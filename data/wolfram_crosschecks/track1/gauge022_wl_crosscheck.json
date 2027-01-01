@@ -1,0 +1,60 @@
+{
+  "campaign": "gauge-022",
+  "wolfram_version": "14.3.0 for Linux x86 (64-bit) (July 31, 2025)",
+  "infra_gauge_theory_symbols": 56,
+  "all_checks_passed": true,
+  "check1_b50_effective_resistance_and_vr": {
+    "V": 18,
+    "E": 52,
+    "moore_penrose_max_err": 0.0,
+    "projector_max_err": 0.0,
+    "diag_zero_max_err": 0.0,
+    "sym_max_err": 0.0,
+    "triangle_ineq_max_viol": 0.0,
+    "foster_theorem_sum": 17.0,
+    "foster_theorem_err": 0.0,
+    "precision_digits": 80,
+    "passed": true
+  },
+  "check2_b51_susy_hodge_s3_determinant": {
+    "s3_nilpotency_zero": true,
+    "s3_chi": 0,
+    "s3_betti": [1, 0, 0, 1],
+    "s3_susy_hodge_poly_diff": 0,
+    "s3_subdivided_chi": 0,
+    "s3_subdivided_betti": [1, 0, 0, 1],
+    "s3_subdivided_susy_hodge_poly_diff": 0,
+    "pachner_14_delta_S_ferm_m05": -11.5477290530,
+    "pachner_14_delta_S_bos_m05": 11.5477290530,
+    "passed": true
+  },
+  "check3_b51_3d_gapless_zero_self_energy_and_grad": {
+    "zero_self_energy_max_err": 0.0,
+    "grad_80digit_fd_max_err": 7.1e-53,
+    "E_merged_d0": 0.0,
+    "E_sep_d1": 0.0769898621229,
+    "E_sep_d2": 0.0941490728842,
+    "attractive_monotonicity": true,
+    "passed": true
+  },
+  "check4_b52_hodge_orthogonality_and_decomposition": {
+    "hodge_orthogonality_max_err": 0,
+    "rank_d0": 5,
+    "rank_d1": 9,
+    "dim_harmonic_1": 0,
+    "hodge_dim_sum_exact": true,
+    "passed": true
+  },
+  "check5_b52_casimir_af_stiffness_staircase": {
+    "casimir_ratio_in_0_half_all_N_ge_2": true,
+    "one_loop_af_exact_equiv": true,
+    "three_group_stiffness_staircase": true,
+    "strong_coupling_plaq_and_sigma_hierarchy": true,
+    "passed": true
+  },
+  "check6_b52_regge_convexity_and_gb_recoil": {
+    "regge_bias_variance_poly_diff": 0,
+    "gb_hub_recoil_exact_ineq_n5": true,
+    "passed": true
+  }
+}

@@ -1,0 +1,59 @@
+# Self-contained simulation environment for Discrete Spacetime Gauge Emergence & Phenomenology
+# Includes:
+#  - Scientific Python 3.12 stack (numpy, scipy, networkx, matplotlib, sympy)
+#  - WolframInstitute/HypergraphRewritingEngine (`hypergraph-rewriting-engine` + `hg_evolve` CLI)
+#  - kovasb/setreplace-py (Rust-backed exact SetReplace semantics)
+#  - sjqtentacles/multiway (Rust multiway hypergraph evolution CLI)
+#
+# Build:
+#   docker build -f docker/Dockerfile.playground -t discrete-spacetime-sim:v1 .
+# Run:
+#   docker run --rm -e OPENBLAS_NUM_THREADS=1 -e OMP_NUM_THREADS=1 -e MKL_NUM_THREADS=1 \
+#     -v "$PWD:/workspace" discrete-spacetime-sim:v1 \
+#     python3 /workspace/repro/reproduce.py --tier1
+
+FROM rust:1.85-slim AS rust-builder
+RUN apt-get update && apt-get install -y --no-install-recommends git ca-certificates pkg-config \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN git clone --depth 1 https://github.com/sjqtentacles/multiway.git /src/multiway \
+    && cd /src/multiway && cargo build --release
+
+FROM python:3.12-slim
+
+ARG HRE_RELEASE=v1.0.0-rc3.2
+
+ENV OMP_NUM_THREADS=1 \
+    OPENBLAS_NUM_THREADS=1 \
+    MKL_NUM_THREADS=1 \
+    PYTHONUNBUFFERED=1
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+      curl git ca-certificates build-essential cmake graphviz libgraphviz-dev pkg-config \
+    && rm -rf /var/lib/apt/lists/*
+
+# Install Rust toolchain temporarily only to build setreplace-py wheel via maturin
+RUN curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --profile minimal \
+    && . "$HOME/.cargo/env" \
+    && pip install --no-cache-dir \
+         "numpy>=1.26,<3" "scipy>=1.13,<2" "networkx>=3.2,<4" "matplotlib>=3.8,<4" \
+         "sympy>=1.12,<2" pytest maturin hypergraph-rewriting-engine \
+    && git clone --depth 1 https://github.com/kovasb/setreplace-py.git /tmp/setreplace-py \
+    && (cd /tmp/setreplace-py/python && pip install --no-cache-dir --no-build-isolation .) \
+    && rm -rf /tmp/setreplace-py "$HOME/.cargo" "$HOME/.rustup"
+
+# Install standalone hg_evolve CLI binary from WolframInstitute/HypergraphRewritingEngine release
+RUN ARCH="$(uname -m)" \
+    && case "$ARCH" in \
+         x86_64)  ASSET="hg_evolve-Linux-x86-64" ;; \
+         aarch64) ASSET="hg_evolve-Linux-ARM64" ;; \
+         *) echo "Unsupported arch: $ARCH" && exit 1 ;; \
+       esac \
+    && curl -fSL "https://github.com/WolframInstitute/HypergraphRewritingEngine/releases/download/${HRE_RELEASE}/${ASSET}" \
+         -o /usr/local/bin/hg_evolve \
+    && chmod +x /usr/local/bin/hg_evolve
+
+COPY --from=rust-builder /src/multiway/target/release/multiway /usr/local/bin/multiway
+
+WORKDIR /workspace
+CMD ["python3"]

@@ -1,0 +1,21 @@
+{
+  "sweep_id": "gauge-018",
+  "wolfram_version": 14.3,
+  "infra_geometry_loaded": true,
+  "b34_o8_polar_gauge_inv_err_60dig": 0.0,
+  "b34_o8_polar_gauge_inv_precision_digits": 56.48,
+  "b34_nonabelian_2x2_stokes_err_60dig": 0.0,
+  "b34_nonabelian_2x2_stokes_precision_digits": 57.23,
+  "b35_dyn4d_tets_by_slice": [8, 9],
+  "b35_dyn4d_chiral_square": true,
+  "b35_dyn4d_nPos_color": 138,
+  "b35_dyn4d_nNeg_color": 138,
+  "b35_dyn4d_su3_skew_err_80dig": 0.0,
+  "b35_dyn4d_su3_skew_precision_digits": 79.28,
+  "b35_dyn4d_su3_4d_gauge_cov_err_80dig": 0.0,
+  "b35_dyn4d_su3_4d_gauge_cov_precision_digits": 78.46,
+  "b36_gauss_bonnet_flip_diff": 0,
+  "b36_irreg_2d_gn_z2_symbolic_err": 0,
+  "b36_rjmcmc_detailed_balance_symbolic_err": 0,
+  "all_checks_passed": true
+}

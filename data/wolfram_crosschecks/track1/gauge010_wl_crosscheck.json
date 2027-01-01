@@ -1,0 +1,13 @@
+{
+  "wl_version": 14.3,
+  "exp8D_cyc4_overlapping_nonabelian": true,
+  "exp8D_cyc4_group_orders_2_3_4_plaqs": [6, 24, 120],
+  "exp7_T10_matsubara_exact_sin_pi_10": 0.3090169943749474,
+  "exp7_T10_matsubara_sv_abs_err": 0.0,
+  "b07_pachner_23_delta_chi": 0,
+  "b07_pachner_23_nTot_nPos_nNeg": [68, 34, 34],
+  "b07_pachner_23_D0_max_abs": 1.0,
+  "b07_pachner_23_nnz": 418,
+  "b07_pachner_23_anti_herm_err": 0.0,
+  "b07_pachner_23_u1_gauge_cov_err": 3.1401849173675503e-16
+}

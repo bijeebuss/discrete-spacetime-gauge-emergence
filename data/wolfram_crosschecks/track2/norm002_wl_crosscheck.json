@@ -1,0 +1,36 @@
+{
+  "engine": "14.3.0 for Linux x86 (64-bit) (July 31, 2025)",
+  "infraGaugeTheory_symbols": 56,
+  "check1_N04": {
+    "creutz_area_law": "sig",
+    "creutz_perim_law": "0",
+    "L4_D1_exact_rational": "21/32",
+    "L4_D1_80dig_err": "0``79",
+    "pass": true
+  },
+  "check2_N05": {
+    "eichhorn_versteegen_gY_star_diff": "0",
+    "beta_prime_0": "-fg",
+    "beta_prime_gStar": "2 fg",
+    "exact_ODE_diff": "0",
+    "lim_t_inf_UV": "0",
+    "lim_t_negInf_IR": "fg/a",
+    "weyl_4d_invariance_diff": "0",
+    "weighted_u1_SD_integral": "0",
+    "sig2_exact_L4_rational": "1146081368/5036130099",
+    "sig2_exact_L4_20dig": "0.22757183501426459078",
+    "sig2_err_80dig": "0``80.34",
+    "python_cal_n05_sig2_exact": 0.227572,
+    "exact_1p_cos_50dig": "0.47962715840127492350",
+    "python_cal_n05_exact_cos_1p": 0.479627,
+    "pass": true
+  },
+  "check3_N01b": {
+    "probed_sin2_formula_diff": "0",
+    "probed_g32_formula_diff": "0",
+    "lim_b0_inf_sin2": "3/8",
+    "lim_b0_inf_g32": "1",
+    "pass": true
+  },
+  "all_checks_passed": true
+}

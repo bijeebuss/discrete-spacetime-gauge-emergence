@@ -1,0 +1,40 @@
+{
+  "engine": "14.3.0 for Linux x86 (64-bit) (July 31, 2025)",
+  "infra_gauge_theory_symbols": 56,
+  "check1_debye_vs_coulomb_80dig": {
+    "aqq_coulomb_symbolic_diff": 0,
+    "aqq_cornell_symbolic_diff": 0,
+    "aqq_yukawa_symbolic_diff": 0,
+    "boltzmann_mD2_ratio_T4_over_T6": 10.1626260792,
+    "discrete_Reff_alpha_eff_80dig_err": "0``78.54060751224077"
+  },
+  "check2_polyakov_uv_renorm_and_casimir": {
+    "self_energy_norm_correlator_cancel_diff": 0,
+    "string_tension_Z_perimeter_cancel_diff": 0,
+    "casimir_adj_over_fund_SU3": "9/4",
+    "casimir_adj_over_fund_SU2": "8/3",
+    "kaczmarek_Z138_pow6_T4_to_T10_factor": 6.906762437
+  },
+  "check3_induced_coupling_matching_and_2loop": {
+    "blw_coupling_bijection_roundtrip_diff": 0,
+    "lepage_mackenzie_weak_shift_diff": 0,
+    "hopping_m045_vs_m035_Nf_ratio": 1.317027798,
+    "pure_YM_SU3_2loop_pred_from_T4_3p659": {
+      "T4": 3.659,
+      "T6": 4.0321413,
+      "T8": 4.2948531,
+      "T10": 4.4976327,
+      "dBeta_4to6": 0.3731413,
+      "dBeta_6to8": 0.26271183,
+      "dBeta_8to10": 0.20277958
+    }
+  },
+  "check4_multigen_sm_pendleton_ross_and_4mn4fp_80dig": {
+    "sm_b3_minus_b2_Ngen_deriv": 0,
+    "sm_b2_minus_b1_Ngen_deriv": 0,
+    "pendleton_ross_Rstar_Ngen3_exact": "2/9",
+    "pendleton_ross_flow_zero_diff": 0,
+    "nested_4MN4FP_in1_n4_rev_err_80dig": "0``78.24245496746865",
+    "nested_4MN4FP_in2_n4_rev_err_80dig": "0``78.2422687184655"
+  }
+}

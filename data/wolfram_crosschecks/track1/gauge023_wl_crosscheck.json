@@ -1,0 +1,45 @@
+{
+  "engine": "14.3.0 for Linux x86 (64-bit) (July 31, 2025)",
+  "infraguagetheory_symbols": 56,
+  "all_checks_passed": true,
+  "check1_b54_bars_green_and_kp_normalization": {
+    "su2_bars_green_max_err_80dig": 4.031414761076e-78,
+    "su3_bars_green_vs_weyl_max_rel_err_80dig": 1.688018363824e-73,
+    "su2_symbolic_deriv_err": 0,
+    "z_su3_at_1p4": 1.7992349527619634,
+    "pass": true
+  },
+  "check2_b54_bosonic_vs_fermionic_force_and_gibbs": {
+    "ferm_plus_bos_force_cancellation_err_80dig": 0.0,
+    "ferm_plus_bos_force_accuracy_digits": 75.39,
+    "ferm_fd_rel_err_80dig": 1.535635511952e-51,
+    "bos_fd_rel_err_80dig": 3.663716959505e-51,
+    "gibbs_mean_bos_quench_ferm": [1.051635895552, 1.383333333333, 1.991519176015],
+    "gibbs_strict_ordering": true,
+    "pass": true
+  },
+  "check3_b54_joint_um_rjmcmc_detailed_balance": {
+    "joint_UM_rjmcmc_symbolic_roundtrip_err": 0,
+    "pass": true
+  },
+  "check4_b55_T10_matsubara_and_rp3_z2": {
+    "T10_matsubara_symbolic_err": 0,
+    "T10_sin_pi10_radical_err": 0,
+    "T10_sin_pi10_val": 0.3090169943749474,
+    "z2_flat_triangle_su3_plaq_invariance": true,
+    "pass": true
+  },
+  "check5_b56_spectral_action_monodromy_creutz": {
+    "wilson_frob_O6_err_80dig": 0.0,
+    "wilson_frob_O6_accuracy_digits": 78.64,
+    "wilson_frob_U3_err_80dig": 0.0,
+    "wilson_frob_U3_accuracy_digits": 79.02,
+    "unitary_moment_k1_to_6_max_err_80dig": 0.0,
+    "unitary_moment_k1_to_6_accuracy_digits": 75.88,
+    "pure_braid_comm_frob_gauge_inv_err_80dig": 0.0,
+    "pure_braid_comm_frob_gauge_inv_accuracy_digits": 76.42,
+    "creutz_identity_err_80dig": 0.0,
+    "creutz_identity_accuracy_digits": 79.41,
+    "pass": true
+  }
+}

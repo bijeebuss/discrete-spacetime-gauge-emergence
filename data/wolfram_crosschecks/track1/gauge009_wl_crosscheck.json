@@ -1,0 +1,7 @@
+{
+  "wl_version": 14.3,
+  "freudenthal_L6_ewald_fft_vs_pinv_max_err": 2.211772431870429e-17,
+  "hmc_analytic_force_vs_fd_err": 1.3764788420189689e-08,
+  "overlapping_klein4_nonabelian": true,
+  "overlapping_klein4_group_order": 6
+}

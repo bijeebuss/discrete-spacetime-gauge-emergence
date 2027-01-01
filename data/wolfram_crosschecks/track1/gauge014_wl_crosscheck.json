@@ -1,0 +1,20 @@
+{
+  "wolfram_version": "14.3.0 for Linux x86 (64-bit) (July 31, 2025)",
+  "session_id": "SIWJEcb3",
+  "B22_regge4D_detailed_balance_exact_symbolic_err": 0,
+  "B23_common_refinement_sym_err": 9.769962616701378e-15,
+  "B23_common_refinement_backtrack_err": 3.827524101855497e-15,
+  "B23_O4_basis_gauge_inv_err": 4.884981308350689e-15,
+  "B23_2D_KD_chiral_anticomm_exact_err": 0,
+  "B24_RP3_exact_algebraic_Z2_torsion_lifting": {
+    "rp3_gf2_cocycle_dim": 1,
+    "rp3_bad_faces": 0,
+    "rp3_twisted_d1d0_exact_err": 0,
+    "rp3_twisted_d2d1_exact_err": 0,
+    "rp3_B_dim": 3344,
+    "rp3_trivial_exact_Q_zeros_chiral": 1,
+    "rp3_twisted_exact_Q_zeros_chiral": 0,
+    "rp3_exact_topological_lifting_proven": true
+  },
+  "all_checks_passed": true
+}

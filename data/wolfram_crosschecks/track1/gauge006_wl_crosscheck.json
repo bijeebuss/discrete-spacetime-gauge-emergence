@@ -1,0 +1,43 @@
+{
+  "engine": "Wolfram Engine 14.3 (WolframInstitute`InfraGeometry`DifferentialForms + independent 4D Kahler-Dirac)",
+  "pinch_census_no_nac": [
+    {"L": 3, "events": 300, "mean_dupT": 6.0, "mean_degenT": 13.8, "mean_bdy": 0.0307, "mean_branch": 0.0313},
+    {"L": 4, "events": 400, "mean_dupT": 10.6, "mean_degenT": 13.2, "mean_bdy": 0.0242, "mean_branch": 0.0240},
+    {"L": 5, "events": 500, "mean_dupT": 16.6, "mean_degenT": 16.8, "mean_bdy": 0.0208, "mean_branch": 0.0204}
+  ],
+  "differential_forms_audit": {
+    "local_strict_ke8_zv16_T3": {
+      "V": 27, "E": 204, "F": 354, "T": 177, "chi": 0,
+      "open_bdy_faces": 0, "branch_faces": 0,
+      "d2_0form_max_err": 0, "gauge_inv_dF_max_err": 0,
+      "steenrod_cup1_err": 0, "cupAB_nnz": 459
+    },
+    "setreplace_14_fuel_k2_T3": {
+      "V": 39, "E": 237, "F": 396, "T": 198, "chi": 0,
+      "open_bdy_faces": 0, "branch_faces": 0,
+      "d2_0form_max_err": 0, "gauge_inv_dF_max_err": 0,
+      "steenrod_cup1_err": 0, "cupAB_nnz": 381
+    },
+    "pachner_2rule_ergodic_T3": {
+      "V": 27, "E": 196, "F": 338, "T": 169, "chi": 0,
+      "open_bdy_faces": 0, "branch_faces": 0,
+      "d2_0form_max_err": 0, "gauge_inv_dF_max_err": 0,
+      "steenrod_cup1_err": 0, "cupAB_nnz": 401
+    }
+  },
+  "kd4d_independent_crosscheck": {
+    "complex": "local_strict_ke8_zv16_T3 (L=3, T=4)",
+    "N_chiral_4d": 1524,
+    "wl_skew_err": 0.0,
+    "wl_chiral_err": 0.0,
+    "wl_4d_gauge_cov_err": 9.485749680535094e-16,
+    "wl_free_3d_zero_modes": 8,
+    "wl_logdet_m20": 4524.821844338645,
+    "py_logdet_m20": 4524.821844338641,
+    "abs_diff_logdet": 3.637978807091713e-12,
+    "wl_pbp_m008": 0.0825986795979152,
+    "py_pbp_m008": 0.0825986795978736,
+    "abs_diff_pbp": 4.159173006001993e-14,
+    "max_diff_lowest6_eigs_sq": 1.8892006015125418e-14
+  }
+}

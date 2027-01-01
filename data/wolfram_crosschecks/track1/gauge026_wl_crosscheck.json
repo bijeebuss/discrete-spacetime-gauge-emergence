@@ -1,0 +1,53 @@
+{
+	"engine": "14.3.0 for Linux x86 (64-bit) (July 31, 2025)",
+	"infra_gauge_theory_symbols": 56,
+	"check1_bifundamental_qL_2_3_p1": {
+		"w6_unitarity_err_80dig": "0``79.0968171159781",
+		"w6_mixed_product_err_80dig": "0``78.4938204686013",
+		"w6_trace_mult_err_80dig": "0``77.85164937317415",
+		"w6_det_factor_err_80dig": "0``79.17553623015867",
+		"tri_bifund_gauge_inv_err_80dig": "0``77.71267037628073",
+		"tri_bifund_Z6_det_inv_err_80dig": "0``78.90889652233997",
+		"tri_noncongruent_q2_Z6_delta": 6.55217286093227,
+		"fd_partial_trace_theta_rel_err_80dig": "1.031108273192055240359866071`3.8960909530510817*^-50",
+		"fd_partial_trace_SU2_rel_err_80dig": "6.4895586961256705186955701`1.392800230507501*^-52",
+		"fd_partial_trace_SU3_rel_err_80dig": "1.07662779147463750436938526`2.0809664027938655*^-51"
+	},
+	"check2_SM_anomaly_and_N01_bridge": {
+		"anom_grav_Y": 0,
+		"anom_Y3": 0,
+		"anom_SU2_sq_Y": 0,
+		"anom_SU3_sq_Y": 0,
+		"anom_SU3_cubed": 0,
+		"anom_BmL_Y2": 0,
+		"anom_BmL_SU2": 0,
+		"anom_BpL_SU2": 2,
+		"witten_SU2_doublets_per_gen": 4,
+		"witten_SU2_even": true,
+		"all_hypercharge_sols_yq1": [
+			[-4, 2, -3, 6],
+			[2, -4, -3, 6]
+		],
+		"hypercharge_chiral_uniqueness_exact": true,
+		"sin2_theta_W_GUT_exact": "3/8",
+		"sin2_theta_W_GUT_numeric": 0.375
+	},
+	"check3_catterall_KD_anomaly_inflow": {
+		"schur_congruence_symbolic_zero": true,
+		"keff_skew_symbolic_zero": true,
+		"keff_chiral_anticomm_symbolic_zero": true,
+		"det_factorization_symbolic_zero": true,
+		"inflow_B3_S2_sum": 0,
+		"inflow_RP2xI_mod4": 0
+	},
+	"check4_4MN4FP_exact_order_and_nested": {
+		"bch_cTTV_residual": 2.268719097817381e-17,
+		"bch_cVVT_residual": 1.5636962958100678e-17,
+		"nested_4MN4FP_rev_err_80dig": "0``77.57696932979984",
+		"nested_4MN4FP_Oh4_halving_ratio": 16.11987388734944
+	},
+	"check5_chi_P_mixture_identity": {
+		"two_state_var_symbolic_err": 0,
+		"volume_ratio_L4_over_L3": 2.3703703703703702
+	}
+}

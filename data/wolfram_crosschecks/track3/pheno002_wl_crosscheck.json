@@ -1,0 +1,18 @@
+{
+	"wolfram_version":1.43e1,
+	"all_pass":true,
+	"p01w3_dec_gauge_exact_zero":true,
+	"p01w3_dec_sym_60digit_err":0.0e-56,
+	"p03b_holdom_sym_cancel_exact_zero":true,
+	"p03b_two_u1_ginv_60digit_err":0.0e-59,
+	"p02_so10_16_all9_anoms_exact_zero":true,
+	"p02_seesaw_sq_identity_exact":true,
+	"p02_seesaw_light_formula":"(-MR + Sqrt[4*mD^2 + MR^2])\/2",
+	"p02_seesaw_match_light":true,
+	"p02_maj_MR0_ginv_60digit_err":0.0e-58,
+	"p02_maj_MR15_higgs_delta_logdet":7.2248040,
+	"p05_bmv_W_formula_at_pi":"2*eta",
+	"p05_bmv_W_exact_2_at_eta1":true,
+	"p05_bmv_critical_overlap_eta_half":true,
+	"p05_bmv_concurrence_sin_half_exact":true
+}

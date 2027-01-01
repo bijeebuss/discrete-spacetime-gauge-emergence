@@ -1,0 +1,9 @@
+# Local build artifacts and reproducibility outputs
+repro_out/
+formal/.lake/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.DS_Store
+*.ots

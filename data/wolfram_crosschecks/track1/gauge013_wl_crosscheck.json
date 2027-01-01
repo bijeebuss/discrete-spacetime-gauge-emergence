@@ -1,0 +1,32 @@
+{
+  "wolfram_version": "14.3.0 for Linux x86 (64-bit) (July 31, 2025)",
+  "session_id": "SIWJEcb3",
+  "B20_qwz_chern_top": -1.0,
+  "B20_qwz_chern_triv": 7.288771145020559e-17,
+  "B20_O3_polar_gauge_inv_err": 7.771561172376096e-16,
+  "B20_O5_polar_gauge_inv_err": 2.220446049250313e-15,
+  "B20_pullback_23_exact_symbolic_err": 0,
+  "B22_regge4D_incremental_exact_symbolic_err": 0,
+  "B14_S3_n2_exact": {
+    "V": 544,
+    "E": 3616,
+    "F": 6144,
+    "T": 3072,
+    "chi": 0,
+    "beta1_Q": 0,
+    "beta1_F2": 0,
+    "d1_d0_zero": true
+  },
+  "B14_RP3_n2_exact": {
+    "V": 272,
+    "E": 1808,
+    "F": 3072,
+    "T": 1536,
+    "chi": 0,
+    "beta1_Q": 0,
+    "beta1_F2": 1,
+    "d1_d0_zero": true
+  },
+  "B14_RP3_InfraGeometry_CochainCup_Leibniz_exact_err": 0,
+  "all_checks_passed": true
+}

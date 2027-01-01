@@ -1,0 +1,10 @@
+{
+  "wl_version": 14.3,
+  "b09_su3_z3_plaq_invariance_err": 0.0,
+  "b09_su3_z3_polyakov_rot_err": 4.443059973708341e-17,
+  "b09_su3_z3_cos3_invariance_err": 3.3306690738754696e-16,
+  "b02_s7_unitary_err": 0.0,
+  "b02_s7_eigenphases_deg": [-154.29, -102.86, -51.43, 0.0, 51.43, 102.86, 154.29],
+  "b02_s7_max_u1_gap_rad": 0.8975979010256552,
+  "b08_gaussian_self_energy_cancel_err": 1.1102230246251565e-16
+}

@@ -1,0 +1,55 @@
+{
+  "wolfram_version": 14.3,
+  "infraGaugeTheory_symbols": 56,
+  "infraGeometry_diffForms_loaded": true,
+  "B46_SU2_beta0_80digit": {
+    "N_c": 2,
+    "chiral_det_factorization_err": 0.0,
+    "chiral_det_factorization_precision_digits": 77.78,
+    "beta0_Nf4_logdet_gauge_inv_err": 0.0,
+    "beta0_Nf4_logdet_gauge_inv_digits": 80.0,
+    "beta0_Nf4_force_rel_err": 0.0,
+    "beta0_Nf4_force_digits": 80.0
+  },
+  "B46_SU3_beta0_80digit": {
+    "N_c": 3,
+    "chiral_det_factorization_err": 0.0,
+    "chiral_det_factorization_precision_digits": 77.64,
+    "beta0_Nf4_logdet_gauge_inv_err": 0.0,
+    "beta0_Nf4_logdet_gauge_inv_digits": 80.0,
+    "beta0_Nf4_force_rel_err": 2.73515e-51,
+    "beta0_Nf4_force_digits": 50.56
+  },
+  "B46_S1_T4_center_breaking_symbolic": {
+    "z3_gap_exact_factor": "(3*(5 + 32*m^2 + 32*m^4))/256",
+    "z2_gap_exact_factor": "(1 + 8*m^2 + 8*m^4)/16",
+    "z3_strictly_pos_all_real_m": true,
+    "z2_strictly_pos_all_real_m": true
+  },
+  "B47_B48_Green_and_EReff_70digit": {
+    "vertex_degrees": [5, 4, 4, 5, 4, 4, 4],
+    "shifted_MP_LG_err": 0.0,
+    "shifted_MP_GLG_err": 0.0,
+    "shifted_MP_G1_err": 0.0,
+    "shifted_MP_precision_digits": 69.28,
+    "zero_self_energy_max_err": 0.0,
+    "eReff_grad_rel_err": 0.0,
+    "eReff_grad_digits": 70.0
+  },
+  "B43_T10_matsubara_exact_err": 0,
+  "B48_pachner3_exact": {
+    "dChi_23": 0,
+    "dChi_14": 0,
+    "dChiralBal_23": 0,
+    "dChiralBal_14": 0,
+    "dF2T_23": 0,
+    "dF2T_14": 0
+  },
+  "B48_degrand_toussaint_S3_exact": {
+    "bianchi_d2d1_err": 0,
+    "closed_S3_colsum_err": 0,
+    "integrality_err": 0.0,
+    "total_monopole_charge_sum": 0.0
+  },
+  "all_checks_passed": true
+}

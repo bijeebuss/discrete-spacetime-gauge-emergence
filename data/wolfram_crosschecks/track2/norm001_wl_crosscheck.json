@@ -1,0 +1,37 @@
+{
+  "engine": "14.3.0 for Linux x86 (64-bit) (July 31, 2025)",
+  "infraGaugeTheory_symbols": 56,
+  "check1_N01": {
+    "deg_sin2_thetaW": "3/8",
+    "deg_g3_over_g2_sq": "1",
+    "ql_sin2_formula_diff": "0",
+    "ql_g32_formula_diff": "0",
+    "ql_dSin2_dr_diff": "0",
+    "ql_lim_r0": "1/4",
+    "ql_lim_rInf": "9/20",
+    "ql_tradeoff_diff": "0",
+    "z6_adjoint_max_err_80dig": "0``79.11",
+    "su2_adjoint_bridge_err_80dig": "0``79.27",
+    "pass": true
+  },
+  "check2_N02": {
+    "u1_schwinger_dyson_symbolic_integral": "0",
+    "su2_schwinger_dyson_symbolic_integral": "0",
+    "single_plaq_convexity_fpp_at_05_1_2": [0.456194712737, 0.354346032450, 0.164223197721],
+    "gc_1p_exact_mean_mu_015_045_075": [1.095441946097742, 0.991215526321768, 0.887257578965949],
+    "pass": true
+  },
+  "check3_N03": {
+    "proj_scale_invariance_err_80dig": "0",
+    "gap_scale_ratio_err_80dig": "0``77.53",
+    "eym_eq_d_minus_tr_err_80dig": "0``79.19",
+    "eym_O4_conj_invariance_err_80dig": "0``78.44",
+    "pass": true
+  },
+  "check4_N06": {
+    "alpha_EM_inv_deg_diff": "0",
+    "coord_bijection_errs": ["0", "0", "0"],
+    "pass": true
+  },
+  "all_checks_passed": true
+}

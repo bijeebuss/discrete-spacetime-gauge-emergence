@@ -1,0 +1,38 @@
+# Standalone Lakefile for building the 16 Mathlib-only physics modules directly on any
+# host with `elan` (Lean v4.29.1) without Docker or InfraFormalization.
+#
+# Usage:
+#   cd formal
+#   lake -f lakefile.standalone.toml exe cache get
+#   lake -f lakefile.standalone.toml build WolframGaugeStandalone
+name = "WolframGaugeStandalone"
+defaultTargets = ["WolframGaugeStandalone"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.29.1"
+
+[[lean_lib]]
+name = "WolframGaugeStandalone"
+
+[[lean_lib]]
+name = "WolframGauge"
+roots = [
+  "WolframGauge.SusyHodgeDet",
+  "WolframGauge.KahlerDiracPairing",
+  "WolframGauge.GaussBonnetAndRefinement",
+  "WolframGauge.LatticeGaugeCenter",
+  "WolframGauge.SakharovGaugeAndGreen",
+  "WolframGauge.ContinuumAndCohomology",
+  "WolframGauge.SpectralActionAndMonodromy",
+  "WolframGauge.ChiralSymmetryAndReggeDynamics",
+  "WolframGauge.StandardModelQuotientAndScaling",
+  "WolframGauge.BifundamentalAndAnomalyInflow",
+  "WolframGauge.RenormalizationAndRunning",
+  "WolframGauge.NormalizationBounds",
+  "WolframGauge.FoliationAndAsymptoticSafety",
+  "WolframGauge.ConformalWindowAndExtensiveConstraints",
+  "WolframGauge.PauliVillarsAndSpectralNormalization",
+  "WolframGauge.DebyeScreeningAndPolyakovRenorm",
+]

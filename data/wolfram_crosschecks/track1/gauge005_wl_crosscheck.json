@@ -1,0 +1,23 @@
+{
+  "engine": "Wolfram Engine 14.3 (WolframInstitute`InfraGeometry`DifferentialForms`)",
+  "pachner_2rule_ergodic_T3": {
+    "V": 27, "E": 190, "F": 326, "T": 163,
+    "chi": 0, "open_bdy_faces": 0, "branch_faces": 0,
+    "d2_max_err": 0, "gauge_inv_F_err": 0, "steenrod_cup1_err": 0, "cupAB_nnz": 309
+  },
+  "pachner_grow20_degreg_T3": {
+    "V": 52, "E": 334, "F": 564, "T": 282,
+    "chi": 0, "open_bdy_faces": 0, "branch_faces": 0,
+    "d2_max_err": 0, "gauge_inv_F_err": 0, "steenrod_cup1_err": 0, "cupAB_nnz": 506
+  },
+  "pachner_midcv_boundary_T3": {
+    "V": 40, "E": 273, "F": 466, "T": 233,
+    "chi": 0, "open_bdy_faces": 0, "branch_faces": 0,
+    "d2_max_err": 0, "gauge_inv_F_err": 0, "steenrod_cup1_err": 0, "cupAB_nnz": 491
+  },
+  "pachner_unreg_control_T3": {
+    "V": 42, "E": 293, "F": 502, "T": 251,
+    "chi": 0, "open_bdy_faces": 0, "branch_faces": 0,
+    "d2_max_err": 0, "gauge_inv_F_err": 0, "steenrod_cup1_err": 0, "cupAB_nnz": 569
+  }
+}

@@ -1,0 +1,2274 @@
+{
+  "sweep_id": "gauge-003",
+  "timestamp_utc": "2026-12-21T08:24:46.983669+00:00",
+  "total_screened": 3234,
+  "multiway_scan_meta": {
+    "mw_scan_3ary_2to3": {
+      "elapsed_s": 123.52,
+      "extracted": 45,
+      "rc": 0
+    },
+    "mw_scan_4ary_2to3": {
+      "elapsed_s": 84.53,
+      "extracted": 45,
+      "rc": 0
+    }
+  },
+  "status_counts": {
+    "too_small": 2566,
+    "hub_collapse": 144,
+    "ok": 283,
+    "tube_1d": 153,
+    "low_diam": 88
+  },
+  "ok_count": 283,
+  "percolating_count": 184,
+  "high_pl_low_dis_count": 0,
+  "elapsed_s": 219.16,
+  "worker_cpu_s": 171.77,
+  "survivor_summaries": [
+    {
+      "name": "rpach4_47",
+      "rule_key": "78bace56e46db3e6",
+      "stratum": "pachner_rand_pair",
+      "signature": "2_4 -> 4_4 | 2_4 -> 2_4",
+      "status": "ok",
+      "V": 210,
+      "E": 624,
+      "F_hyp": 577,
+      "diam": 10,
+      "max_deg": 11,
+      "mean_deg": 5.94,
+      "deg_cv": 0.4635,
+      "d_H": 2.033,
+      "d_S0": 1.8188,
+      "dual_gc_hyp": 1.0,
+      "P_over_L": 5.162,
+      "CV_disorder": 0.3452,
+      "max_P_over_L": 11,
+      "n_3cells_T4": 1984,
+      "rules_used": {
+        "0": 205
+      },
+      "stage1_score": 4.1969,
+      "elapsed_s": 0.223,
+      "bucket": "ultra_low_dis"
+    },
+    {
+      "name": "s4e_4_633",
+      "rule_key": "400d64b17aba7698",
+      "stratum": "sim4_edge_2to4",
+      "signature": "2_4 -> 4_4",
+      "status": "ok",
+      "V": 210,
+      "E": 1068,
+      "F_hyp": 1144,
+      "diam": 6,
+      "max_deg": 36,
+      "mean_deg": 10.17,
+      "deg_cv": 0.5958,
+      "d_H": 2.3314,
+      "d_S0": 2.6969,
+      "dual_gc_hyp": 1.0,
+      "P_over_L": 8.005,
+      "CV_disorder": 0.3882,
+      "max_P_over_L": 29,
+      "n_3cells_T4": 9264,
+      "rules_used": null,
+      "stage1_score": 5.2613,
+      "elapsed_s": 0.385,
+      "bucket": "low_dis_high_pl"
+    },
+    {
+      "name": "s4e_4_703",
+      "rule_key": "cc16d4fa133d56c4",
+      "stratum": "sim4_edge_2to4",
+      "signature": "2_4 -> 4_4",
+      "status": "ok",
+      "V": 210,
+      "E": 675,
+      "F_hyp": 636,
+      "diam": 12,
+      "max_deg": 20,
+      "mean_deg": 6.43,
+      "deg_cv": 0.5788,
+      "d_H": 2.0185,
+      "d_S0": 1.7579,
+      "dual_gc_hyp": 0.9654,
+      "P_over_L": 5.731,
+      "CV_disorder": 0.391,
+      "max_P_over_L": 20,
+      "n_3cells_T4": 3002,
+      "rules_used": null,
+      "stage1_score": 4.0202,
+      "elapsed_s": 0.159,
+      "bucket": "low_dis_high_pl"
+    },
+    {
+      "name": "rot_sim4_166_e3sh3",
+      "rule_key": "1e8342d7786a82bd",
+      "stratum": "mut_sim4_166",
+      "signature": "2_4 -> 4_4",
+      "status": "ok",
+      "V": 210,
+      "E": 739,
+      "F_hyp": 614,
+      "diam": 7,
+      "max_deg": 32,
+      "mean_deg": 7.04,
+      "deg_cv": 0.6256,
+      "d_H": 2.3566,
+      "d_S0": 2.4584,
+      "dual_gc_hyp": 1.0,
+      "P_over_L": 6.018,
+      "CV_disorder": 0.3987,
+      "max_P_over_L": 29,
+      "n_3cells_T4": 3447,
+      "rules_used": null,
+      "stage1_score": 4.4146,
+      "elapsed_s": 0.269,
+      "bucket": "low_dis_high_pl"
+    },
+    {
+      "name": "m2_sim4_166_22",
+      "rule_key": "856af8e0c983429b",
+      "stratum": "mut2_sim4_166",
+      "signature": "2_4 -> 4_4",
+      "status": "ok",
+      "V": 210,
+      "E": 645,
+      "F_hyp": 566,
+      "diam": 8,
+      "max_deg": 15,
+      "mean_deg": 6.14,
+      "deg_cv": 0.5765,
+      "d_H": 2.3057,
+      "d_S0": 1.9766,
+      "dual_gc_hyp": 1.0,
+      "P_over_L": 5.373,
+      "CV_disorder": 0.4009,
+      "max_P_over_L": 15,
+      "n_3cells_T4": 2315,
+      "rules_used": null,
+      "stage1_score": 4.5133,
+      "elapsed_s": 0.145,
+      "bucket": "low_dis_high_pl"
+    },
+    {
+      "name": "m1_sim4_166_e2s3v4",
+      "rule_key": "baea3dcdefbbc02a",
+      "stratum": "mut_sim4_166",
+      "signature": "2_4 -> 4_4",
+      "status": "ok",
+      "V": 210,
+      "E": 668,
+      "F_hyp": 654,
+      "diam": 7,
+      "max_deg": 30,
+      "mean_deg": 6.36,
+      "deg_cv": 0.6427,
+      "d_H": 2.3693,
+      "d_S0": 2.3228,
+      "dual_gc_hyp": 1.0,
+      "P_over_L": 5.61,
+      "CV_disorder": 0.4071,
+      "max_P_over_L": 26,
+      "n_3cells_T4": 2758,
+      "rules_used": null,
+      "stage1_score": 4.239,
+      "elapsed_s": 0.204,
+      "bucket": "low_dis_high_pl"
+    },
+    {
+      "name": "m1_sim4_68_e0s0v4",
+      "rule_key": "2d31b2dca9901c11",
+      "stratum": "mut_sim4_68",
+      "signature": "2_4 -> 4_4",
+      "status": "ok",
+      "V": 210,
+      "E": 731,
+      "F_hyp": 807,
+      "diam": 9,
+      "max_deg": 27,
+      "mean_deg": 6.96,
+      "deg_cv": 0.6091,
+      "d_H": 2.1692,
+      "d_S0": 1.8804,
+      "dual_gc_hyp": 1.0,
+      "P_over_L": 5.814,
+      "CV_disorder": 0.409,
+      "max_P_over_L": 23,
+      "n_3cells_T4": 3070,
+      "rules_used": null,
+      "stage1_score": 3.8963,
+      "elapsed_s": 0.27,
+      "bucket": "low_dis_high_pl"
+    },
+    {
+      "name": "s4e_4_586",
+      "rule_key": "08dedccb81435fc5",
+      "stratum": "sim4_edge_2to4",
+      "signature": "2_4 -> 4_4",
+      "status": "ok",
+      "V": 210,
+      "E": 1043,
+      "F_hyp": 1147,
+      "diam": 6,
+      "max_deg": 34,
+      "mean_deg": 9.93,
+      "deg_cv": 0.5995,
+      "d_H": 2.0768,
+      "d_S0": 2.1754,
+      "dual_gc_hyp": 1.0,
+      "P_over_L": 7.937,
+      "CV_disorder": 0.4202,
+      "max_P_over_L": 32,
+      "n_3cells_T4": 8916,
+      "rules_used": null,
+      "stage1_score": 4.6207,
+      "elapsed_s": 0.585,
+      "bucket": "low_dis_high_pl"
+    },
+    {
+      "name": "s4e_4_773",
+      "rule_key": "a91f28389be0f71c",
+      "stratum": "sim4_edge_2to4",
+      "signature": "2_4 -> 4_4",
+      "status": "ok",
+      "V": 210,
+      "E": 1013,
+      "F_hyp": 1052,
+      "diam": 6,
+      "max_deg": 38,
+      "mean_deg": 9.65,
+      "deg_cv": 0.6565,
+      "d_H": 2.5124,
+      "d_S0": 2.6973,
+      "dual_gc_hyp": 0.9753,
+      "P_over_L": 7.68,
+      "CV_disorder": 0.4211,
+      "max_P_over_L": 33,
+      "n_3cells_T4": 7912,
+      "rules_used": null,
+      "stage1_score": 4.8264,
+      "elapsed_s": 0.536,
+      "bucket": "low_dis_high_pl"
+    },
+    {
+      "name": "m1_sim4_166_e3s1v7",
+      "rule_key": "df746e38f4716010",
+      "stratum": "mut_sim4_166",
+      "signature": "2_4 -> 4_4",
+      "status": "ok",
+      "V": 210,
+      "E": 825,
+      "F_hyp": 917,
+      "diam": 6,
+      "max_deg": 39,
+      "mean_deg": 7.86,
+      "deg_cv": 0.6658,
+      "d_H": 2.5962,
+      "d_S0": 2.6648,
+      "dual_gc_hyp": 1.0,
+      "P_over_L": 6.793,
+      "CV_disorder": 0.4276,
+      "max_P_over_L": 33,
+      "n_3cells_T4": 5312,
+      "rules_used": null,
+      "stage1_score": 4.4439,
+      "elapsed_s": 0.359,
+      "bucket": "low_dis_high_pl"
+    },
+    {
+      "name": "s4e_4_777",
+      "rule_key": "fdbed3623e5b87df",
+      "stratum": "sim4_edge_2to4",
+      "signature": "2_4 -> 4_4",
+      "status": "ok",
+      "V": 210,
+      "E": 952,
+      "F_hyp": 1050,
+      "diam": 5,
+      "max_deg": 35,
+      "mean_deg": 9.07,
+      "deg_cv": 0.6127,
+      "d_H": 2.4162,
+      "d_S0": 2.482,
+      "dual_gc_hyp": 1.0,
+      "P_over_L": 7.096,
+      "CV_disorder": 0.4283,
+      "max_P_over_L": 31,
+      "n_3cells_T4": 6045,
+      "rules_used": null,
+      "stage1_score": 4.6767,
+      "elapsed_s": 0.479,
+      "bucket": "low_dis_high_pl"
+    },
+    {
+      "name": "s4e_4_865",
+      "rule_key": "b32faffcff6b2288",
+      "stratum": "sim4_edge_2to4",
+      "signature": "2_4 -> 4_4",
+      "status": "ok",
+      "V": 210,
+      "E": 1120,
+      "F_hyp": 1315,
+      "diam": 5,
+      "max_deg": 60,
+      "mean_deg": 10.67,
+      "deg_cv": 0.7065,
+      "d_H": 2.4644,
+      "d_S0": 2.7431,
+      "dual_gc_hyp": 1.0,
+      "P_over_L": 8.755,
+      "CV_disorder": 0.434,
+      "max_P_over_L": 46,
+      "n_3cells_T4": 12341,
+      "rules_used": null,
+      "stage1_score": 4.655,
+      "elapsed_s": 0.689,
+      "bucket": "low_dis_high_pl"
+    },
+    {
+      "name": "m1_sim4_68_e0s0v1",
+      "rule_key": "892e0696b82d36dc",
+      "stratum": "mut_sim4_68",
+      "signature": "2_4 -> 4_4",
+      "status": "ok",
+      "V": 210,
+      "E": 876,
+      "F_hyp": 1157,
+      "diam": 5,
+      "max_deg": 40,
+      "mean_deg": 8.34,
+      "deg_cv": 0.7016,
+      "d_H": 2.5417,
+      "d_S0": 2.4817,
+      "dual_gc_hyp": 1.0,
+      "P_over_L": 6.869,
+      "CV_disorder": 0.4374,
+      "max_P_over_L": 35,
+      "n_3cells_T4": 5520,
+      "rules_used": null,
+      "stage1_score": 4.404,
+      "elapsed_s": 0.59,
+      "bucket": "low_dis_high_pl"
+    },
+    {
+      "name": "s4f_4_981",
+      "rule_key": "f3d1222fd7b16d18",
+      "stratum": "sim4_face_2to4",
+      "signature": "2_4 -> 4_4",
+      "status": "ok",
+      "V": 210,
+      "E": 981,
+      "F_hyp": 1197,
+      "diam": 6,
+      "max_deg": 62,
+      "mean_deg": 9.34,
+      "deg_cv": 0.7063,
+      "d_H": 2.459,
+      "d_S0": 2.3841,
+      "dual_gc_hyp": 1.0,
+      "P_over_L": 7.606,
+      "CV_disorder": 0.4441,
+      "max_P_over_L": 49,
+      "n_3cells_T4": 7796,
+      "rules_used": null,
+      "stage1_score": 4.1522,
+      "elapsed_s": 0.537,
+      "bucket": "low_dis_high_pl"
+    },
+    {
+      "name": "s4e_4_567",
+      "rule_key": "74f838fc564fb7bb",
+      "stratum": "sim4_edge_2to4",
+      "signature": "2_4 -> 4_4",
+      "status": "ok",
+      "V": 210,
+      "E": 798,
+      "F_hyp": 774,
+      "diam": 8,
+      "max_deg": 40,
+      "mean_deg": 7.6,
+      "deg_cv": 0.6857,
+      "d_H": 2.1523,
+      "d_S0": 2.013,
+      "dual_gc_hyp": 1.0,
+      "P_over_L": 6.41,
+      "CV_disorder": 0.4448,
+      "max_P_over_L": 35,
+      "n_3cells_T4": 4340,
+      "rules_used": null,
+      "stage1_score": 3.6605,
+      "elapsed_s": 0.34,
+      "bucket": "low_dis_high_pl"
+    },
+    {
+      "name": "m1_sim4_166_e2s2v3",
+      "rule_key": "ca221b2581a9a03b",
+      "stratum": "mut_sim4_166",
+      "signature": "2_4 -> 4_4",
+      "status": "ok",
+      "V": 210,
+      "E": 924,
+      "F_hyp": 1016,
+      "diam": 5,
+      "max_deg": 41,
+      "mean_deg": 8.8,
+      "deg_cv": 0.6923,
+      "d_H": 2.7169,
+      "d_S0": 2.6832,
+      "dual_gc_hyp": 1.0,
+      "P_over_L": 7.45,
+      "CV_disorder": 0.4505,
+      "max_P_over_L": 35,
+      "n_3cells_T4": 7210,
+      "rules_used": null,
+      "stage1_score": 4.575,
+      "elapsed_s": 0.368,
+      "bucket": "low_dis_high_pl"
+    },
+    {
+      "name": "m1_sim4_166_e3s1v3",
+      "rule_key": "a36bc9592e6e48d3",
+      "stratum": "mut_sim4_166",
+      "signature": "2_4 -> 4_4",
+      "status": "ok",
+      "V": 210,
+      "E": 691,
+      "F_hyp": 689,
+      "diam": 6,
+      "max_deg": 32,
+      "mean_deg": 6.58,
+      "deg_cv": 0.7381,
+      "d_H": 2.6803,
+      "d_S0": 2.8217,
+      "dual_gc_hyp": 1.0,
+      "P_over_L": 5.76,
+      "CV_disorder": 0.4509,
+      "max_P_over_L": 27,
+      "n_3cells_T4": 2987,
+      "rules_used": null,
+      "stage1_score": 4.0375,
+      "elapsed_s": 0.226,
+      "bucket": "low_dis_high_pl"
+    },
+    {
+      "name": "m2_sim4_68_19",
+      "rule_key": "a77ae63b68782b99",
+      "stratum": "mut2_sim4_68",
+      "signature": "2_4 -> 4_4",
+      "status": "ok",
+      "V": 210,
+      "E": 955,
+      "F_hyp": 1158,
+      "diam": 5,
+      "max_deg": 46,
+      "mean_deg": 9.1,
+      "deg_cv": 0.746,
+      "d_H": 2.5152,
+      "d_S0": 2.7581,
+      "dual_gc_hyp": 1.0,
+      "P_over_L": 7.058,
+      "CV_disorder": 0.4557,
+      "max_P_over_L": 38,
+      "n_3cells_T4": 5966,
+      "rules_used": null,
+      "stage1_score": 4.2476,
+      "elapsed_s": 0.468,
+      "bucket": "low_dis_high_pl"
+    },
+    {
+      "name": "s4v_4_258",
+      "rule_key": "39c230c5f1e71fc0",
+      "stratum": "sim4_vtx_2to4",
+      "signature": "2_4 -> 4_4",
+      "status": "ok",
+      "V": 210,
+      "E": 922,
+      "F_hyp": 908,
+      "diam": 6,
+      "max_deg": 31,
+      "mean_deg": 8.78,
+      "deg_cv": 0.6257,
+      "d_H": 2.5007,
+      "d_S0": 3.747,
+      "dual_gc_hyp": 1.0,
+      "P_over_L": 6.394,
+      "CV_disorder": 0.4608,
+      "max_P_over_L": 33,
+      "n_3cells_T4": 4312,
+      "rules_used": null,
+      "stage1_score": 4.2983,
+      "elapsed_s": 0.477,
+      "bucket": "top_score"
+    },
+    {
+      "name": "pg_sim4_68_p22_sw2_gr",
+      "rule_key": "32868c60b8f029f4",
+      "stratum": "pachner_growth_reg",
+      "signature": "2_4 -> 4_4 | 2_4 -> 2_4",
+      "status": "ok",
+      "V": 210,
+      "E": 943,
+      "F_hyp": 1146,
+      "diam": 5,
+      "max_deg": 50,
+      "mean_deg": 8.98,
+      "deg_cv": 0.7906,
+      "d_H": 2.6209,
+      "d_S0": 2.8369,
+      "dual_gc_hyp": 1.0,
+      "P_over_L": 7.098,
+      "CV_disorder": 0.4908,
+      "max_P_over_L": 44,
+      "n_3cells_T4": 6189,
+      "rules_used": {
+        "0": 205,
+        "1": 30
+      },
+      "stage1_score": 3.9901,
+      "elapsed_s": 0.28,
+      "bucket": "active_2rule_pachner"
+    },
+    {
+      "name": "rpach4_101",
+      "rule_key": "2b0951ec63be20ed",
+      "stratum": "pachner_rand_pair",
+      "signature": "2_4 -> 2_4 | 2_4 -> 4_4",
+      "status": "ok",
+      "V": 210,
+      "E": 1022,
+      "F_hyp": 1394,
+      "diam": 5,
+      "max_deg": 57,
+      "mean_deg": 9.73,
+      "deg_cv": 0.8653,
+      "d_H": 2.6223,
+      "d_S0": 3.556,
+      "dual_gc_hyp": 1.0,
+      "P_over_L": 7.873,
+      "CV_disorder": 0.4912,
+      "max_P_over_L": 43,
+      "n_3cells_T4": 8799,
+      "rules_used": {
+        "1": 205,
+        "0": 67
+      },
+      "stage1_score": 4.1619,
+      "elapsed_s": 0.594,
+      "bucket": "active_2rule_pachner"
+    },
+    {
+      "name": "m2_sim4_68_4",
+      "rule_key": "635d638027950152",
+      "stratum": "mut2_sim4_68",
+      "signature": "2_4 -> 4_4",
+      "status": "ok",
+      "V": 210,
+      "E": 1033,
+      "F_hyp": 1205,
+      "diam": 5,
+      "max_deg": 58,
+      "mean_deg": 9.84,
+      "deg_cv": 0.8607,
+      "d_H": 2.6626,
+      "d_S0": 3.5285,
+      "dual_gc_hyp": 1.0,
+      "P_over_L": 8.199,
+      "CV_disorder": 0.4917,
+      "max_P_over_L": 47,
+      "n_3cells_T4": 9876,
+      "rules_used": null,
+      "stage1_score": 4.2811,
+      "elapsed_s": 0.434,
+      "bucket": "top_score"
+    }
+  ],
+  "survivors": [
+    {
+      "rule_key": "78bace56e46db3e6",
+      "name": "rpach4_47",
+      "signature": "2_4 -> 4_4 | 2_4 -> 2_4",
+      "lhs": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "rhs": [
+        [
+          4,
+          1,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6,
+          4
+        ],
+        [
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          1,
+          5,
+          2,
+          4
+        ]
+      ],
+      "rules_int": [
+        [
+          [
+            [
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              4,
+              5
+            ]
+          ],
+          [
+            [
+              4,
+              1,
+              5,
+              6
+            ],
+            [
+              1,
+              5,
+              6,
+              4
+            ],
+            [
+              1,
+              3,
+              4,
+              6
+            ],
+            [
+              1,
+              5,
+              2,
+              4
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              1,
+              2,
+              4,
+              5
+            ]
+          ],
+          [
+            [
+              3,
+              1,
+              5,
+              4
+            ],
+            [
+              2,
+              3,
+              5,
+              4
+            ]
+          ]
+        ]
+      ],
+      "rule_wolfram": "{{{1, 2, 3, 4}, {2, 3, 4, 5}} -> {{4, 1, 5, 6}, {1, 5, 6, 4}, {1, 3, 4, 6}, {1, 5, 2, 4}}, {{1, 2, 3, 4}, {1, 2, 4, 5}} -> {{3, 1, 5, 4}, {2, 3, 5, 4}}}",
+      "rule_setreplace": [
+        "{{v1, v2, v3, v4}, {v2, v3, v4, v5}} -> {{v4, v1, v5, v6}, {v1, v5, v6, v4}, {v1, v3, v4, v6}, {v1, v5, v2, v4}}",
+        "{{v1, v2, v3, v4}, {v1, v2, v4, v5}} -> {{v3, v1, v5, v4}, {v2, v3, v5, v4}}"
+      ],
+      "rule_multiway": "{{1,2,3,4},{2,3,4,5}}->{{4,1,5,6},{1,5,6,4},{1,3,4,6},{1,5,2,4}}",
+      "rule_multiway_list": [
+        "{{1,2,3,4},{2,3,4,5}}->{{4,1,5,6},{1,5,6,4},{1,3,4,6},{1,5,2,4}}",
+        "{{1,2,3,4},{1,2,4,5}}->{{3,1,5,4},{2,3,5,4}}"
+      ],
+      "init_condition": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "stratum": "pachner_rand_pair",
+      "d_eff_ref": 3.0,
+      "max_degree_ref": 16,
+      "mw_reconvergence_ratio": 0.0
+    },
+    {
+      "rule_key": "400d64b17aba7698",
+      "name": "s4e_4_633",
+      "signature": "2_4 -> 4_4",
+      "lhs": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "rhs": [
+        [
+          1,
+          2,
+          3,
+          7
+        ],
+        [
+          1,
+          2,
+          7,
+          4
+        ],
+        [
+          1,
+          7,
+          2,
+          5
+        ],
+        [
+          7,
+          5,
+          1,
+          2
+        ]
+      ],
+      "rule_wolfram": "{{{1, 2, 3, 4}, {3, 4, 5, 6}} -> {{1, 2, 3, 7}, {1, 2, 7, 4}, {1, 7, 2, 5}, {7, 5, 1, 2}}}",
+      "rule_setreplace": "{{v1, v2, v3, v4}, {v3, v4, v5, v6}} -> {{v1, v2, v3, v7}, {v1, v2, v7, v4}, {v1, v7, v2, v5}, {v7, v5, v1, v2}}",
+      "rule_multiway": "{{1,2,3,4},{3,4,5,6}}->{{1,2,3,7},{1,2,7,4},{1,7,2,5},{7,5,1,2}}",
+      "init_condition": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "stratum": "sim4_edge_2to4",
+      "d_eff_ref": 2.0,
+      "max_degree_ref": 6,
+      "mw_reconvergence_ratio": 0.0
+    },
+    {
+      "rule_key": "cc16d4fa133d56c4",
+      "name": "s4e_4_703",
+      "signature": "2_4 -> 4_4",
+      "lhs": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "rhs": [
+        [
+          5,
+          3,
+          7,
+          2
+        ],
+        [
+          6,
+          7,
+          5,
+          3
+        ],
+        [
+          7,
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          5,
+          6,
+          7
+        ]
+      ],
+      "rule_wolfram": "{{{1, 2, 3, 4}, {3, 4, 5, 6}} -> {{5, 3, 7, 2}, {6, 7, 5, 3}, {7, 3, 4, 6}, {3, 5, 6, 7}}}",
+      "rule_setreplace": "{{v1, v2, v3, v4}, {v3, v4, v5, v6}} -> {{v5, v3, v7, v2}, {v6, v7, v5, v3}, {v7, v3, v4, v6}, {v3, v5, v6, v7}}",
+      "rule_multiway": "{{1,2,3,4},{3,4,5,6}}->{{5,3,7,2},{6,7,5,3},{7,3,4,6},{3,5,6,7}}",
+      "init_condition": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "stratum": "sim4_edge_2to4",
+      "d_eff_ref": 2.0,
+      "max_degree_ref": 6,
+      "mw_reconvergence_ratio": 0.0
+    },
+    {
+      "rule_key": "1e8342d7786a82bd",
+      "name": "rot_sim4_166_e3sh3",
+      "signature": "2_4 -> 4_4",
+      "lhs": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "rhs": [
+        [
+          4,
+          6,
+          1,
+          7
+        ],
+        [
+          1,
+          7,
+          2,
+          6
+        ],
+        [
+          5,
+          7,
+          6,
+          1
+        ],
+        [
+          4,
+          1,
+          2,
+          5
+        ]
+      ],
+      "rule_wolfram": "{{{1, 2, 3, 4}, {3, 4, 5, 6}} -> {{4, 6, 1, 7}, {1, 7, 2, 6}, {5, 7, 6, 1}, {4, 1, 2, 5}}}",
+      "rule_setreplace": "{{v1, v2, v3, v4}, {v3, v4, v5, v6}} -> {{v4, v6, v1, v7}, {v1, v7, v2, v6}, {v5, v7, v6, v1}, {v4, v1, v2, v5}}",
+      "rule_multiway": "{{1,2,3,4},{3,4,5,6}}->{{4,6,1,7},{1,7,2,6},{5,7,6,1},{4,1,2,5}}",
+      "init_condition": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "stratum": "mut_sim4_166",
+      "d_eff_ref": 2.0,
+      "max_degree_ref": 6,
+      "mw_reconvergence_ratio": 0.0
+    },
+    {
+      "rule_key": "856af8e0c983429b",
+      "name": "m2_sim4_166_22",
+      "signature": "2_4 -> 4_4",
+      "lhs": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "rhs": [
+        [
+          4,
+          6,
+          5,
+          7
+        ],
+        [
+          1,
+          7,
+          2,
+          6
+        ],
+        [
+          5,
+          7,
+          6,
+          4
+        ],
+        [
+          1,
+          2,
+          5,
+          4
+        ]
+      ],
+      "rule_wolfram": "{{{1, 2, 3, 4}, {3, 4, 5, 6}} -> {{4, 6, 5, 7}, {1, 7, 2, 6}, {5, 7, 6, 4}, {1, 2, 5, 4}}}",
+      "rule_setreplace": "{{v1, v2, v3, v4}, {v3, v4, v5, v6}} -> {{v4, v6, v5, v7}, {v1, v7, v2, v6}, {v5, v7, v6, v4}, {v1, v2, v5, v4}}",
+      "rule_multiway": "{{1,2,3,4},{3,4,5,6}}->{{4,6,5,7},{1,7,2,6},{5,7,6,4},{1,2,5,4}}",
+      "init_condition": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "stratum": "mut2_sim4_166",
+      "d_eff_ref": 2.0,
+      "max_degree_ref": 6,
+      "mw_reconvergence_ratio": 0.0
+    },
+    {
+      "rule_key": "baea3dcdefbbc02a",
+      "name": "m1_sim4_166_e2s3v4",
+      "signature": "2_4 -> 4_4",
+      "lhs": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "rhs": [
+        [
+          4,
+          6,
+          1,
+          7
+        ],
+        [
+          1,
+          7,
+          2,
+          6
+        ],
+        [
+          5,
+          7,
+          6,
+          4
+        ],
+        [
+          1,
+          2,
+          5,
+          4
+        ]
+      ],
+      "rule_wolfram": "{{{1, 2, 3, 4}, {3, 4, 5, 6}} -> {{4, 6, 1, 7}, {1, 7, 2, 6}, {5, 7, 6, 4}, {1, 2, 5, 4}}}",
+      "rule_setreplace": "{{v1, v2, v3, v4}, {v3, v4, v5, v6}} -> {{v4, v6, v1, v7}, {v1, v7, v2, v6}, {v5, v7, v6, v4}, {v1, v2, v5, v4}}",
+      "rule_multiway": "{{1,2,3,4},{3,4,5,6}}->{{4,6,1,7},{1,7,2,6},{5,7,6,4},{1,2,5,4}}",
+      "init_condition": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "stratum": "mut_sim4_166",
+      "d_eff_ref": 2.0,
+      "max_degree_ref": 6,
+      "mw_reconvergence_ratio": 0.0
+    },
+    {
+      "rule_key": "2d31b2dca9901c11",
+      "name": "m1_sim4_68_e0s0v4",
+      "signature": "2_4 -> 4_4",
+      "lhs": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "rhs": [
+        [
+          4,
+          3,
+          5,
+          6
+        ],
+        [
+          3,
+          5,
+          6,
+          4
+        ],
+        [
+          3,
+          6,
+          4,
+          1
+        ],
+        [
+          6,
+          2,
+          4,
+          5
+        ]
+      ],
+      "rule_wolfram": "{{{1, 2, 3, 4}, {2, 3, 4, 5}} -> {{4, 3, 5, 6}, {3, 5, 6, 4}, {3, 6, 4, 1}, {6, 2, 4, 5}}}",
+      "rule_setreplace": "{{v1, v2, v3, v4}, {v2, v3, v4, v5}} -> {{v4, v3, v5, v6}, {v3, v5, v6, v4}, {v3, v6, v4, v1}, {v6, v2, v4, v5}}",
+      "rule_multiway": "{{1,2,3,4},{2,3,4,5}}->{{4,3,5,6},{3,5,6,4},{3,6,4,1},{6,2,4,5}}",
+      "init_condition": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "stratum": "mut_sim4_68",
+      "d_eff_ref": 2.0,
+      "max_degree_ref": 6,
+      "mw_reconvergence_ratio": 0.0
+    },
+    {
+      "rule_key": "08dedccb81435fc5",
+      "name": "s4e_4_586",
+      "signature": "2_4 -> 4_4",
+      "lhs": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "rhs": [
+        [
+          4,
+          7,
+          1,
+          6
+        ],
+        [
+          1,
+          7,
+          2,
+          4
+        ],
+        [
+          7,
+          4,
+          1,
+          2
+        ],
+        [
+          6,
+          3,
+          1,
+          7
+        ]
+      ],
+      "rule_wolfram": "{{{1, 2, 3, 4}, {3, 4, 5, 6}} -> {{4, 7, 1, 6}, {1, 7, 2, 4}, {7, 4, 1, 2}, {6, 3, 1, 7}}}",
+      "rule_setreplace": "{{v1, v2, v3, v4}, {v3, v4, v5, v6}} -> {{v4, v7, v1, v6}, {v1, v7, v2, v4}, {v7, v4, v1, v2}, {v6, v3, v1, v7}}",
+      "rule_multiway": "{{1,2,3,4},{3,4,5,6}}->{{4,7,1,6},{1,7,2,4},{7,4,1,2},{6,3,1,7}}",
+      "init_condition": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "stratum": "sim4_edge_2to4",
+      "d_eff_ref": 2.0,
+      "max_degree_ref": 6,
+      "mw_reconvergence_ratio": 0.0
+    },
+    {
+      "rule_key": "a91f28389be0f71c",
+      "name": "s4e_4_773",
+      "signature": "2_4 -> 4_4",
+      "lhs": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "rhs": [
+        [
+          7,
+          1,
+          3,
+          6
+        ],
+        [
+          2,
+          6,
+          3,
+          7
+        ],
+        [
+          3,
+          6,
+          1,
+          7
+        ],
+        [
+          1,
+          6,
+          5,
+          7
+        ]
+      ],
+      "rule_wolfram": "{{{1, 2, 3, 4}, {3, 4, 5, 6}} -> {{7, 1, 3, 6}, {2, 6, 3, 7}, {3, 6, 1, 7}, {1, 6, 5, 7}}}",
+      "rule_setreplace": "{{v1, v2, v3, v4}, {v3, v4, v5, v6}} -> {{v7, v1, v3, v6}, {v2, v6, v3, v7}, {v3, v6, v1, v7}, {v1, v6, v5, v7}}",
+      "rule_multiway": "{{1,2,3,4},{3,4,5,6}}->{{7,1,3,6},{2,6,3,7},{3,6,1,7},{1,6,5,7}}",
+      "init_condition": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "stratum": "sim4_edge_2to4",
+      "d_eff_ref": 2.0,
+      "max_degree_ref": 6,
+      "mw_reconvergence_ratio": 0.0
+    },
+    {
+      "rule_key": "df746e38f4716010",
+      "name": "m1_sim4_166_e3s1v7",
+      "signature": "2_4 -> 4_4",
+      "lhs": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "rhs": [
+        [
+          4,
+          6,
+          1,
+          7
+        ],
+        [
+          1,
+          7,
+          2,
+          6
+        ],
+        [
+          5,
+          7,
+          6,
+          1
+        ],
+        [
+          1,
+          7,
+          5,
+          4
+        ]
+      ],
+      "rule_wolfram": "{{{1, 2, 3, 4}, {3, 4, 5, 6}} -> {{4, 6, 1, 7}, {1, 7, 2, 6}, {5, 7, 6, 1}, {1, 7, 5, 4}}}",
+      "rule_setreplace": "{{v1, v2, v3, v4}, {v3, v4, v5, v6}} -> {{v4, v6, v1, v7}, {v1, v7, v2, v6}, {v5, v7, v6, v1}, {v1, v7, v5, v4}}",
+      "rule_multiway": "{{1,2,3,4},{3,4,5,6}}->{{4,6,1,7},{1,7,2,6},{5,7,6,1},{1,7,5,4}}",
+      "init_condition": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "stratum": "mut_sim4_166",
+      "d_eff_ref": 2.0,
+      "max_degree_ref": 6,
+      "mw_reconvergence_ratio": 0.0
+    },
+    {
+      "rule_key": "fdbed3623e5b87df",
+      "name": "s4e_4_777",
+      "signature": "2_4 -> 4_4",
+      "lhs": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "rhs": [
+        [
+          4,
+          6,
+          7,
+          5
+        ],
+        [
+          6,
+          5,
+          7,
+          4
+        ],
+        [
+          6,
+          7,
+          4,
+          2
+        ],
+        [
+          7,
+          3,
+          6,
+          5
+        ]
+      ],
+      "rule_wolfram": "{{{1, 2, 3, 4}, {3, 4, 5, 6}} -> {{4, 6, 7, 5}, {6, 5, 7, 4}, {6, 7, 4, 2}, {7, 3, 6, 5}}}",
+      "rule_setreplace": "{{v1, v2, v3, v4}, {v3, v4, v5, v6}} -> {{v4, v6, v7, v5}, {v6, v5, v7, v4}, {v6, v7, v4, v2}, {v7, v3, v6, v5}}",
+      "rule_multiway": "{{1,2,3,4},{3,4,5,6}}->{{4,6,7,5},{6,5,7,4},{6,7,4,2},{7,3,6,5}}",
+      "init_condition": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "stratum": "sim4_edge_2to4",
+      "d_eff_ref": 2.0,
+      "max_degree_ref": 6,
+      "mw_reconvergence_ratio": 0.0
+    },
+    {
+      "rule_key": "b32faffcff6b2288",
+      "name": "s4e_4_865",
+      "signature": "2_4 -> 4_4",
+      "lhs": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "rhs": [
+        [
+          6,
+          2,
+          5,
+          7
+        ],
+        [
+          6,
+          5,
+          4,
+          7
+        ],
+        [
+          5,
+          3,
+          7,
+          2
+        ],
+        [
+          7,
+          2,
+          4,
+          6
+        ]
+      ],
+      "rule_wolfram": "{{{1, 2, 3, 4}, {3, 4, 5, 6}} -> {{6, 2, 5, 7}, {6, 5, 4, 7}, {5, 3, 7, 2}, {7, 2, 4, 6}}}",
+      "rule_setreplace": "{{v1, v2, v3, v4}, {v3, v4, v5, v6}} -> {{v6, v2, v5, v7}, {v6, v5, v4, v7}, {v5, v3, v7, v2}, {v7, v2, v4, v6}}",
+      "rule_multiway": "{{1,2,3,4},{3,4,5,6}}->{{6,2,5,7},{6,5,4,7},{5,3,7,2},{7,2,4,6}}",
+      "init_condition": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "stratum": "sim4_edge_2to4",
+      "d_eff_ref": 2.0,
+      "max_degree_ref": 6,
+      "mw_reconvergence_ratio": 0.0
+    },
+    {
+      "rule_key": "892e0696b82d36dc",
+      "name": "m1_sim4_68_e0s0v1",
+      "signature": "2_4 -> 4_4",
+      "lhs": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "rhs": [
+        [
+          1,
+          3,
+          5,
+          6
+        ],
+        [
+          3,
+          5,
+          6,
+          4
+        ],
+        [
+          3,
+          6,
+          4,
+          1
+        ],
+        [
+          6,
+          2,
+          4,
+          5
+        ]
+      ],
+      "rule_wolfram": "{{{1, 2, 3, 4}, {2, 3, 4, 5}} -> {{1, 3, 5, 6}, {3, 5, 6, 4}, {3, 6, 4, 1}, {6, 2, 4, 5}}}",
+      "rule_setreplace": "{{v1, v2, v3, v4}, {v2, v3, v4, v5}} -> {{v1, v3, v5, v6}, {v3, v5, v6, v4}, {v3, v6, v4, v1}, {v6, v2, v4, v5}}",
+      "rule_multiway": "{{1,2,3,4},{2,3,4,5}}->{{1,3,5,6},{3,5,6,4},{3,6,4,1},{6,2,4,5}}",
+      "init_condition": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "stratum": "mut_sim4_68",
+      "d_eff_ref": 2.0,
+      "max_degree_ref": 6,
+      "mw_reconvergence_ratio": 0.0
+    },
+    {
+      "rule_key": "f3d1222fd7b16d18",
+      "name": "s4f_4_981",
+      "signature": "2_4 -> 4_4",
+      "lhs": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "rhs": [
+        [
+          5,
+          6,
+          1,
+          4
+        ],
+        [
+          4,
+          2,
+          6,
+          5
+        ],
+        [
+          6,
+          3,
+          5,
+          4
+        ],
+        [
+          2,
+          6,
+          5,
+          3
+        ]
+      ],
+      "rule_wolfram": "{{{1, 2, 3, 4}, {2, 3, 4, 5}} -> {{5, 6, 1, 4}, {4, 2, 6, 5}, {6, 3, 5, 4}, {2, 6, 5, 3}}}",
+      "rule_setreplace": "{{v1, v2, v3, v4}, {v2, v3, v4, v5}} -> {{v5, v6, v1, v4}, {v4, v2, v6, v5}, {v6, v3, v5, v4}, {v2, v6, v5, v3}}",
+      "rule_multiway": "{{1,2,3,4},{2,3,4,5}}->{{5,6,1,4},{4,2,6,5},{6,3,5,4},{2,6,5,3}}",
+      "init_condition": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "stratum": "sim4_face_2to4",
+      "d_eff_ref": 2.0,
+      "max_degree_ref": 6,
+      "mw_reconvergence_ratio": 0.0
+    },
+    {
+      "rule_key": "74f838fc564fb7bb",
+      "name": "s4e_4_567",
+      "signature": "2_4 -> 4_4",
+      "lhs": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "rhs": [
+        [
+          1,
+          5,
+          7,
+          2
+        ],
+        [
+          2,
+          5,
+          1,
+          7
+        ],
+        [
+          7,
+          1,
+          5,
+          3
+        ],
+        [
+          4,
+          7,
+          1,
+          5
+        ]
+      ],
+      "rule_wolfram": "{{{1, 2, 3, 4}, {3, 4, 5, 6}} -> {{1, 5, 7, 2}, {2, 5, 1, 7}, {7, 1, 5, 3}, {4, 7, 1, 5}}}",
+      "rule_setreplace": "{{v1, v2, v3, v4}, {v3, v4, v5, v6}} -> {{v1, v5, v7, v2}, {v2, v5, v1, v7}, {v7, v1, v5, v3}, {v4, v7, v1, v5}}",
+      "rule_multiway": "{{1,2,3,4},{3,4,5,6}}->{{1,5,7,2},{2,5,1,7},{7,1,5,3},{4,7,1,5}}",
+      "init_condition": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "stratum": "sim4_edge_2to4",
+      "d_eff_ref": 2.0,
+      "max_degree_ref": 6,
+      "mw_reconvergence_ratio": 0.0
+    },
+    {
+      "rule_key": "ca221b2581a9a03b",
+      "name": "m1_sim4_166_e2s2v3",
+      "signature": "2_4 -> 4_4",
+      "lhs": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "rhs": [
+        [
+          4,
+          6,
+          1,
+          7
+        ],
+        [
+          1,
+          7,
+          2,
+          6
+        ],
+        [
+          5,
+          7,
+          3,
+          1
+        ],
+        [
+          1,
+          2,
+          5,
+          4
+        ]
+      ],
+      "rule_wolfram": "{{{1, 2, 3, 4}, {3, 4, 5, 6}} -> {{4, 6, 1, 7}, {1, 7, 2, 6}, {5, 7, 3, 1}, {1, 2, 5, 4}}}",
+      "rule_setreplace": "{{v1, v2, v3, v4}, {v3, v4, v5, v6}} -> {{v4, v6, v1, v7}, {v1, v7, v2, v6}, {v5, v7, v3, v1}, {v1, v2, v5, v4}}",
+      "rule_multiway": "{{1,2,3,4},{3,4,5,6}}->{{4,6,1,7},{1,7,2,6},{5,7,3,1},{1,2,5,4}}",
+      "init_condition": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "stratum": "mut_sim4_166",
+      "d_eff_ref": 2.0,
+      "max_degree_ref": 6,
+      "mw_reconvergence_ratio": 0.0
+    },
+    {
+      "rule_key": "a36bc9592e6e48d3",
+      "name": "m1_sim4_166_e3s1v3",
+      "signature": "2_4 -> 4_4",
+      "lhs": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "rhs": [
+        [
+          4,
+          6,
+          1,
+          7
+        ],
+        [
+          1,
+          7,
+          2,
+          6
+        ],
+        [
+          5,
+          7,
+          6,
+          1
+        ],
+        [
+          1,
+          3,
+          5,
+          4
+        ]
+      ],
+      "rule_wolfram": "{{{1, 2, 3, 4}, {3, 4, 5, 6}} -> {{4, 6, 1, 7}, {1, 7, 2, 6}, {5, 7, 6, 1}, {1, 3, 5, 4}}}",
+      "rule_setreplace": "{{v1, v2, v3, v4}, {v3, v4, v5, v6}} -> {{v4, v6, v1, v7}, {v1, v7, v2, v6}, {v5, v7, v6, v1}, {v1, v3, v5, v4}}",
+      "rule_multiway": "{{1,2,3,4},{3,4,5,6}}->{{4,6,1,7},{1,7,2,6},{5,7,6,1},{1,3,5,4}}",
+      "init_condition": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "stratum": "mut_sim4_166",
+      "d_eff_ref": 2.0,
+      "max_degree_ref": 6,
+      "mw_reconvergence_ratio": 0.0
+    },
+    {
+      "rule_key": "a77ae63b68782b99",
+      "name": "m2_sim4_68_19",
+      "signature": "2_4 -> 4_4",
+      "lhs": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "rhs": [
+        [
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          3,
+          5,
+          6,
+          4
+        ],
+        [
+          3,
+          6,
+          4,
+          1
+        ],
+        [
+          6,
+          2,
+          4,
+          5
+        ]
+      ],
+      "rule_wolfram": "{{{1, 2, 3, 4}, {2, 3, 4, 5}} -> {{2, 3, 5, 6}, {3, 5, 6, 4}, {3, 6, 4, 1}, {6, 2, 4, 5}}}",
+      "rule_setreplace": "{{v1, v2, v3, v4}, {v2, v3, v4, v5}} -> {{v2, v3, v5, v6}, {v3, v5, v6, v4}, {v3, v6, v4, v1}, {v6, v2, v4, v5}}",
+      "rule_multiway": "{{1,2,3,4},{2,3,4,5}}->{{2,3,5,6},{3,5,6,4},{3,6,4,1},{6,2,4,5}}",
+      "init_condition": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "stratum": "mut2_sim4_68",
+      "d_eff_ref": 2.0,
+      "max_degree_ref": 6,
+      "mw_reconvergence_ratio": 0.0
+    },
+    {
+      "rule_key": "39c230c5f1e71fc0",
+      "name": "s4v_4_258",
+      "signature": "2_4 -> 4_4",
+      "lhs": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "rhs": [
+        [
+          7,
+          4,
+          8,
+          6
+        ],
+        [
+          4,
+          7,
+          1,
+          8
+        ],
+        [
+          8,
+          1,
+          7,
+          4
+        ],
+        [
+          3,
+          4,
+          1,
+          8
+        ]
+      ],
+      "rule_wolfram": "{{{1, 2, 3, 4}, {4, 5, 6, 7}} -> {{7, 4, 8, 6}, {4, 7, 1, 8}, {8, 1, 7, 4}, {3, 4, 1, 8}}}",
+      "rule_setreplace": "{{v1, v2, v3, v4}, {v4, v5, v6, v7}} -> {{v7, v4, v8, v6}, {v4, v7, v1, v8}, {v8, v1, v7, v4}, {v3, v4, v1, v8}}",
+      "rule_multiway": "{{1,2,3,4},{4,5,6,7}}->{{7,4,8,6},{4,7,1,8},{8,1,7,4},{3,4,1,8}}",
+      "init_condition": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "stratum": "sim4_vtx_2to4",
+      "d_eff_ref": 2.0,
+      "max_degree_ref": 6,
+      "mw_reconvergence_ratio": 0.0
+    },
+    {
+      "rule_key": "32868c60b8f029f4",
+      "name": "pg_sim4_68_p22_sw2_gr",
+      "signature": "2_4 -> 4_4 | 2_4 -> 2_4",
+      "lhs": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "rhs": [
+        [
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          3,
+          5,
+          6,
+          4
+        ],
+        [
+          3,
+          6,
+          4,
+          1
+        ],
+        [
+          6,
+          2,
+          4,
+          5
+        ]
+      ],
+      "rules_int": [
+        [
+          [
+            [
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              4,
+              5
+            ]
+          ],
+          [
+            [
+              2,
+              3,
+              5,
+              6
+            ],
+            [
+              3,
+              5,
+              6,
+              4
+            ],
+            [
+              3,
+              6,
+              4,
+              1
+            ],
+            [
+              6,
+              2,
+              4,
+              5
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              3,
+              4,
+              5,
+              6
+            ]
+          ],
+          [
+            [
+              1,
+              2,
+              3,
+              5
+            ],
+            [
+              2,
+              4,
+              5,
+              6
+            ]
+          ]
+        ]
+      ],
+      "rule_wolfram": "{{{1, 2, 3, 4}, {2, 3, 4, 5}} -> {{2, 3, 5, 6}, {3, 5, 6, 4}, {3, 6, 4, 1}, {6, 2, 4, 5}}, {{1, 2, 3, 4}, {3, 4, 5, 6}} -> {{1, 2, 3, 5}, {2, 4, 5, 6}}}",
+      "rule_setreplace": [
+        "{{v1, v2, v3, v4}, {v2, v3, v4, v5}} -> {{v2, v3, v5, v6}, {v3, v5, v6, v4}, {v3, v6, v4, v1}, {v6, v2, v4, v5}}",
+        "{{v1, v2, v3, v4}, {v3, v4, v5, v6}} -> {{v1, v2, v3, v5}, {v2, v4, v5, v6}}"
+      ],
+      "rule_multiway": "{{1,2,3,4},{2,3,4,5}}->{{2,3,5,6},{3,5,6,4},{3,6,4,1},{6,2,4,5}}",
+      "rule_multiway_list": [
+        "{{1,2,3,4},{2,3,4,5}}->{{2,3,5,6},{3,5,6,4},{3,6,4,1},{6,2,4,5}}",
+        "{{1,2,3,4},{3,4,5,6}}->{{1,2,3,5},{2,4,5,6}}"
+      ],
+      "init_condition": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "stratum": "pachner_growth_reg",
+      "d_eff_ref": 3.0,
+      "max_degree_ref": 16,
+      "mw_reconvergence_ratio": 0.0
+    },
+    {
+      "rule_key": "2b0951ec63be20ed",
+      "name": "rpach4_101",
+      "signature": "2_4 -> 2_4 | 2_4 -> 4_4",
+      "lhs": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          4,
+          5
+        ]
+      ],
+      "rhs": [
+        [
+          1,
+          5,
+          4,
+          3
+        ],
+        [
+          4,
+          3,
+          2,
+          5
+        ]
+      ],
+      "rules_int": [
+        [
+          [
+            [
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              1,
+              2,
+              4,
+              5
+            ]
+          ],
+          [
+            [
+              1,
+              5,
+              4,
+              3
+            ],
+            [
+              4,
+              3,
+              2,
+              5
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              4,
+              5
+            ]
+          ],
+          [
+            [
+              3,
+              6,
+              4,
+              5
+            ],
+            [
+              1,
+              5,
+              4,
+              6
+            ],
+            [
+              5,
+              2,
+              6,
+              3
+            ],
+            [
+              2,
+              6,
+              3,
+              1
+            ]
+          ]
+        ]
+      ],
+      "rule_wolfram": "{{{1, 2, 3, 4}, {1, 2, 4, 5}} -> {{1, 5, 4, 3}, {4, 3, 2, 5}}, {{1, 2, 3, 4}, {2, 3, 4, 5}} -> {{3, 6, 4, 5}, {1, 5, 4, 6}, {5, 2, 6, 3}, {2, 6, 3, 1}}}",
+      "rule_setreplace": [
+        "{{v1, v2, v3, v4}, {v1, v2, v4, v5}} -> {{v1, v5, v4, v3}, {v4, v3, v2, v5}}",
+        "{{v1, v2, v3, v4}, {v2, v3, v4, v5}} -> {{v3, v6, v4, v5}, {v1, v5, v4, v6}, {v5, v2, v6, v3}, {v2, v6, v3, v1}}"
+      ],
+      "rule_multiway": "{{1,2,3,4},{1,2,4,5}}->{{1,5,4,3},{4,3,2,5}}",
+      "rule_multiway_list": [
+        "{{1,2,3,4},{1,2,4,5}}->{{1,5,4,3},{4,3,2,5}}",
+        "{{1,2,3,4},{2,3,4,5}}->{{3,6,4,5},{1,5,4,6},{5,2,6,3},{2,6,3,1}}"
+      ],
+      "init_condition": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "stratum": "pachner_rand_pair",
+      "d_eff_ref": 3.0,
+      "max_degree_ref": 16,
+      "mw_reconvergence_ratio": 0.0
+    },
+    {
+      "rule_key": "635d638027950152",
+      "name": "m2_sim4_68_4",
+      "signature": "2_4 -> 4_4",
+      "lhs": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "rhs": [
+        [
+          2,
+          3,
+          1,
+          6
+        ],
+        [
+          3,
+          1,
+          6,
+          4
+        ],
+        [
+          3,
+          6,
+          4,
+          1
+        ],
+        [
+          6,
+          2,
+          4,
+          5
+        ]
+      ],
+      "rule_wolfram": "{{{1, 2, 3, 4}, {2, 3, 4, 5}} -> {{2, 3, 1, 6}, {3, 1, 6, 4}, {3, 6, 4, 1}, {6, 2, 4, 5}}}",
+      "rule_setreplace": "{{v1, v2, v3, v4}, {v2, v3, v4, v5}} -> {{v2, v3, v1, v6}, {v3, v1, v6, v4}, {v3, v6, v4, v1}, {v6, v2, v4, v5}}",
+      "rule_multiway": "{{1,2,3,4},{2,3,4,5}}->{{2,3,1,6},{3,1,6,4},{3,6,4,1},{6,2,4,5}}",
+      "init_condition": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "stratum": "mut2_sim4_68",
+      "d_eff_ref": 2.0,
+      "max_degree_ref": 6,
+      "mw_reconvergence_ratio": 0.0
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+	"wolfram_version":1.43e1,
+	"all_pass":true,
+	"nT_reg":162,
+	"nT_irreg":165,
+	"p01_d1d0_exact_zero":true,
+	"p01_stokes_reg_exact_zero":true,
+	"p01_parity_L1_comm_exact_zero":true,
+	"p01_parity_H_anticomm_exact_zero":true,
+	"p01_stokes_irreg_exact_zero":true,
+	"p01_irreg_3move_max_chiral_split":1.5728726575985223e-2,
+	"p03a_susy_hodge_60digit_err":0.0,
+	"p03a_kabat_ghost_cancel_60digit_err":0.0,
+	"p03a_kabat_continuum_exact":true,
+	"p03a_kabat_sm_c1":"1\/6",
+	"p03a_kabat_2gen_c1":"-7\/3",
+	"p03a_kabat_3nuR_c1":"2\/3",
+	"p03a_kabat_darkphoton_c1":"-1\/2",
+	"p04_su3_cup_80digit_ginv_err":0.0,
+	"p04_su3_z3_80digit_err":0.0,
+	"p04_su2_to_su3_embed_symbolic_diff":0,
+	"p04_ape_polar_80digit_cov_err":0.0
+}

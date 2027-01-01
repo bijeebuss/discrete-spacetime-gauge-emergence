@@ -1,0 +1,18 @@
+-- Mathlib-only root importing all 16 standalone physics formalization modules
+-- (excludes only `SmokeTest.lean`, which bridges into Wolfram Institute's `InfraFormalization`).
+import WolframGauge.SusyHodgeDet
+import WolframGauge.KahlerDiracPairing
+import WolframGauge.GaussBonnetAndRefinement
+import WolframGauge.LatticeGaugeCenter
+import WolframGauge.SakharovGaugeAndGreen
+import WolframGauge.ContinuumAndCohomology
+import WolframGauge.SpectralActionAndMonodromy
+import WolframGauge.ChiralSymmetryAndReggeDynamics
+import WolframGauge.StandardModelQuotientAndScaling
+import WolframGauge.BifundamentalAndAnomalyInflow
+import WolframGauge.RenormalizationAndRunning
+import WolframGauge.NormalizationBounds
+import WolframGauge.FoliationAndAsymptoticSafety
+import WolframGauge.ConformalWindowAndExtensiveConstraints
+import WolframGauge.PauliVillarsAndSpectralNormalization
+import WolframGauge.DebyeScreeningAndPolyakovRenorm

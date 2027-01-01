@@ -1,0 +1,35 @@
+{
+  "wolfram_version": "14.3.0 for Linux x86 (64-bit) (July 31, 2025)",
+  "session_id": "gOAIUWK2",
+  "b29_and_lean_susy_hodge_S3_K5": {
+    "fvec": [5, 10, 10, 5],
+    "chi": 0,
+    "d1d0_zero": true,
+    "d2d1_zero": true,
+    "exact_general_poly_diff_is_zero": true,
+    "exact_chi0_kd_sq_diff_is_zero": true
+  },
+  "b29_and_lean_susy_hodge_open_chi1": {
+    "fvec": [4, 6, 4, 1],
+    "chi": 1,
+    "d1d0_zero": true,
+    "d2d1_zero": true,
+    "exact_general_poly_diff_is_zero": true,
+    "exact_chi0_kd_sq_diff_is_zero": true
+  },
+  "b29_and_lean_susy_hodge_S3_subdiv14": {
+    "fvec": [6, 14, 16, 8],
+    "chi": 0,
+    "d1d0_zero": true,
+    "d2d1_zero": true,
+    "exact_general_poly_diff_is_zero": true,
+    "exact_chi0_kd_sq_diff_is_zero": true
+  },
+  "b28_gn_z2_conjugation_err": 0,
+  "b28_gn_hellmann_feynman_80digit_grad_err": 7.9e-52,
+  "b28_gn_hellmann_feynman_below_1e45": true,
+  "b30_det_neg_I3": -1,
+  "b30_flat_z2_triangle_plaq_invariance": true,
+  "b30_flat_z2_temporal_rect_invariance": true,
+  "all_checks_passed": true
+}

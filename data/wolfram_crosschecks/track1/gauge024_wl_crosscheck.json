@@ -1,0 +1,59 @@
+{
+  "engine": "14.3.0 for Linux x86 (64-bit) (July 31, 2025)",
+  "infra_gauge_theory_symbols": 56,
+  "working_precision_digits": 80,
+  "all_checks_passed": true,
+  "check1_b57_hasenbusch_mass_preconditioning": {
+    "scalar_cov_symbolic_err": 0,
+    "det_factorization_rel_err_80dig": 0.0,
+    "det_factorization_accuracy_digits": 76.0,
+    "matrix_cov_identity_err_80dig": 0.0,
+    "matrix_cov_identity_accuracy_digits": 77.0,
+    "ir_force_80dig_rel_err": 2.2e-50,
+    "pass": true
+  },
+  "check2_b57_omelyan_2mn_symplectic_and_reversible": {
+    "lambda_opt_exact_val": "0.19318332750378357396",
+    "lambda_code_abs_diff": 2.60371e-17,
+    "err3_ratio_2LF_over_2MN": 10.89550663,
+    "nested_2mn_symplectic_err_80dig": 0.0,
+    "nested_2mn_symplectic_accuracy_digits": 79.0,
+    "nested_2mn_det_err_80dig": 0.0,
+    "nested_2mn_det_accuracy_digits": 78.0,
+    "nested_2mn_time_rev_err_80dig": 0.0,
+    "nested_2mn_time_rev_accuracy_digits": 79.0,
+    "pass": true
+  },
+  "check3_b57_product_U1_x_SUN_gauge_and_rjmcmc": {
+    "U1xSU2": {
+      "plaq_factorization_err_80dig": 0.0,
+      "plaq_factorization_accuracy_digits": 78.0,
+      "simultaneous_gauge_inv_err_80dig": 0.0,
+      "simultaneous_gauge_inv_accuracy_digits": 77.0,
+      "det_prod_err_80dig": 0.0,
+      "det_prod_accuracy_digits": 79.0,
+      "fd_u1_theta_rel_err": 3.81e-51,
+      "fd_suN_rel_err": 2.16e-51
+    },
+    "U1xSU3": {
+      "plaq_factorization_err_80dig": 0.0,
+      "plaq_factorization_accuracy_digits": 78.0,
+      "simultaneous_gauge_inv_err_80dig": 0.0,
+      "simultaneous_gauge_inv_accuracy_digits": 77.0,
+      "det_prod_err_80dig": 0.0,
+      "det_prod_accuracy_digits": 79.0,
+      "fd_u1_theta_rel_err": 9.32e-51,
+      "fd_suN_rel_err": 0.0,
+      "fd_suN_accuracy_digits": 51.0
+    },
+    "rj_product_detailed_balance_sym_err": 0,
+    "pass": true
+  },
+  "check4_b58_b59_regge_23_and_matsubara_chiral": {
+    "regge_23_delta_symbolic_err": 0,
+    "regge_23_32_cancel_symbolic_err": 0,
+    "matsubara_T10_symbolic_err": 0,
+    "k_regge_equilateral_20dig": 5.10429931211954,
+    "pass": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "engine": "Wolfram Engine 14.3",
+  "B31_3D_K5_d1d0_d2d1_exact_err": [0, 0],
+  "B31_3D_GN_Z2_conjugation_exact_symbolic_err": 0,
+  "B31_3D_GN_80digit_hellmann_feynman_grad_err": 1e-52,
+  "B31_3D_sym_23_60digit_polar_backtrack_err": 0.0,
+  "B32_su3_gellmann_norm_exact_symbolic_err": 0,
+  "B32_su3_100digit_gauge_force_abs_err": 2.086e-61,
+  "B32_su3_100digit_fermion_force_pos_and_neg_abs_err": 4.954e-61,
+  "B32_Z3_center_breaking_det_k0_T4": "(1 + 2*m^2)^4 / 16",
+  "B32_Z3_center_breaking_det_k1_T4": "(1 + 16*(m^2 + m^4))^2 / 256",
+  "B32_Z3_center_breaking_diff_k0_minus_k1": "3*(5 + 32*(m^2 + m^4)) / 256",
+  "B32_Z3_real_positive_sector_strictly_favored_all_m": true,
+  "InfraGeometry_loaded": true,
+  "all_checks_passed": true
+}

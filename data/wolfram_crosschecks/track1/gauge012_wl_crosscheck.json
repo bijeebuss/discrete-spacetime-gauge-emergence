@@ -1,0 +1,11 @@
+{
+  "wl_version": 14.3,
+  "infragram_cup_symbol": "WolframInstitute`InfraGeometry`DifferentialForms`PackagePrivate`CochainCup",
+  "b11_infragram_cup_formula_diff": 0.0,
+  "b11_s3_closed_stokes_err": 0.0,
+  "b10_su2_exp_quat_hom_err": 0.0,
+  "b10_su2_gauge_force_err": 0.0,
+  "b10_su2_fermion_force_pos_err": 0.0,
+  "b10_su2_fermion_force_neg_err": 0.0,
+  "b04_vonmises_besselI0_err": 1.3583320511344815e-21
+}

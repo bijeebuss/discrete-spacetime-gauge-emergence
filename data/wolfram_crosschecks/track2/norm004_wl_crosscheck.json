@@ -1,0 +1,48 @@
+{
+  "wolfram_version": "14.3.0 for Linux x86 (64-bit) (July 31, 2025)",
+  "infra_gauge_theory_symbols": 56,
+  "all_pass": true,
+  "check1_n10_pauli_villars": {
+    "pass": true,
+    "su3_nf8_b0_b1_nfBZ_gap_nfAF": "{17/3, 2/3, 153/19, 1/19, 33/2}",
+    "su2_nf8_b0_b1_nfBZ_nfAF_gstar2": "{2, -20, 272/49, 11, (8*Pi^2)/5}",
+    "pv_det_cancel": 1,
+    "pv_uv_limit": 1,
+    "pv_shifts_80dig": [
+      "-8.0000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "-3.1604938271604938271604938271604938271604938271604938271604938271604938271604938"
+    ],
+    "walk_deriv_at_star": 0,
+    "walk_integral_err": 0
+  },
+  "check2_n11_spectral_entanglement": {
+    "pass": true,
+    "landau_a0": "Pi^(-2)",
+    "landau_c4_exact": "1/(3*Pi^2)",
+    "landau_c4_80dig": "0.033773727880779257147959821069909212968119591557415516281869677298057706987411814",
+    "landau_c4_vs_4qed_err": "0",
+    "cc_grav_to_gauge_ratio": "(f2*Lam^2*NN)/(2*f4)",
+    "cc_cutoff_rescaling": "s^2",
+    "cc_sm_sin2": "3/8",
+    "tr_d2_u1_gi_err_80dig": "0.",
+    "peschel_bin_sym_err_80dig": "0",
+    "peschel_bin_max_err_80dig": "0",
+    "peschel_6site_purity_err_80dig": "0``77.5273006289974"
+  },
+  "check3_n12_three_group_gqw": {
+    "pass": true,
+    "su5_5plet_T1q_T1l_T1_T2_T3": "{1/5, 3/10, 1/2, 1/2, 1/2}",
+    "tong_z6_q3_err": 0,
+    "tong_z6_l2_err": 0,
+    "B_GQW_pure": "1/2",
+    "B_GQW_complete_n5": "1/2",
+    "B_GQW_quarks_only_1": "15/38",
+    "B_GQW_leptons_only_1": "65/106",
+    "R_tree_cancel_errs": [
+      0,
+      0,
+      0
+    ],
+    "alpha_EM_shift_err": 0
+  }
+}

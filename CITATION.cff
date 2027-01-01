@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code, formal proofs, datasets, or report, please cite it as below."
+type: software
+title: "Emergent Standard Model Gauge Structure, Coupling Normalization Bounds, and Testable Phenomenology on Dynamically Rewritten Discrete Spacetimes"
+version: "1.0.0"
+date-released: "2026-12-31"
+authors:
+  - family-names: "Welnick"
+    given-names: "Michael C"
+license: "Apache-2.0"
+keywords:
+  - discrete spacetime
+  - lattice gauge theory
+  - Kahler-Dirac fermions
+  - simplicial gravity
+  - Pachner moves
+  - Wolfram physics
+  - Lean 4
+  - formal verification
+  - quantum gravity phenomenology
+  - BMV entanglement
+  - Lorentz invariance violation
+abstract: >-
+  A reproducible computational and formally verified investigation of emergent
+  Standard Model gauge structure, gauge-coupling normalization bounds, and
+  falsifiable physical experiments on irregular, dynamically rewritten,
+  cap-free closed simplicial spacetimes with zero bare gauge couplings and zero
+  bare gravitational action. Includes Dockerized Python simulation code across
+  three research tracks, 2,136 append-only experimental ledger records, 29
+  Wolfram Engine 14.3 symbolic/high-precision cross-checks, and 17 Lean 4 /
+  Mathlib modules (2,167 zero-sorryAx declarations).

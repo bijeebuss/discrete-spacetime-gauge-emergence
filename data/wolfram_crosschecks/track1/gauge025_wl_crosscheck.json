@@ -1,0 +1,42 @@
+{
+	"engine": "14.3.0 for Linux x86 (64-bit) (July 31, 2025)",
+	"infra_gauge_theory_symbols": 56,
+	"check1_tong_Z6_and_triple_SM": {
+		"tong_congruence_all6_zero": true,
+		"z6_order_6_exact": true,
+		"z6_link_inv_symbolic": [
+			0,
+			0,
+			0
+		],
+		"z6_avg_vanish_symbolic_exact": true,
+		"tri_SM_gauge_inv_err_80dig": "0``76.38523356045536",
+		"tri_SM_Z6_det_inv_err_80dig": "0``78.12498824750503",
+		"tri_lepton_quotient_breaking_delta": 1.1032783,
+		"tri_SM_Z6_theta_fd_rel_err_80dig": "8.420191299063718765554801`0.4680071441426275*^-53",
+		"triple_RJ_detailed_balance_symbolic_err": 0
+	},
+	"check2_hasenbusch_and_omelyan_4MN": {
+		"hasenbusch_kappa_factorization_err": 0,
+		"hasenbusch_optimal_m1_star_exact_errs": [
+			0,
+			0
+		],
+		"omelyan_4MN4FP_symp_err_80dig": "0``77.48942045658576",
+		"omelyan_4MN4FP_det_err_80dig": "0``77.48942045658576",
+		"omelyan_4MN4FP_rev_err_80dig": "0``77.48942045658576",
+		"omelyan_4MN4FP_O_h4_scaling_ratio": 16.021435
+	},
+	"check3_matsubara_and_1loop_AF": {
+		"matsubara_T4_6_8_10_strict_monotone": true,
+		"one_loop_AF_thresholds_exact": true,
+		"b0_SU3_16": 0.3333333333333333,
+		"b0_SU3_17": -0.3333333333333333,
+		"b0_SU2_10": 0.6666666666666666,
+		"b0_SU2_11": 0,
+		"b0_QED_1": -0.6666666666666666
+	},
+	"check4_static_potential_telescoping": {
+		"sigma_telescoping_symbolic_err": 0
+	}
+}

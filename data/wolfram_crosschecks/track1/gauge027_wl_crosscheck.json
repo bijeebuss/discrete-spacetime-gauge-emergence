@@ -1,0 +1,38 @@
+{
+  "engine": "14.3.0 for Linux x86 (64-bit) (July 31, 2025)",
+  "infra_gauge_theory_symbols": 56,
+  "check1_full1gen_cross_induction_80dig": {
+    "su2_pseudoreality_UT_eps_U_err": "0``79.34623405176387",
+    "su2_pseudoreality_conj_err": "0``79.46831678779283",
+    "weak_isospin_dR_cross_induction_err": "0``78.23670739753474",
+    "weak_isospin_uR_cross_induction_err": "0``78.14663718578082",
+    "tong_Z6_all5_multiplets_err": "0``78.61124477942269"
+  },
+  "check2_cascade_shield_moments": {
+    "gaussian_k3_p9_symbolic_diff": 0,
+    "von_mises_I3_over_I0_at_P20": 0.001374773096,
+    "von_mises_I3_over_I0_at_P70": 0.09464989343,
+    "von_mises_cascade_jump_P20_to_P70": 68.847647
+  },
+  "check3_2loop_beta_scheme_and_banks_zaks": {
+    "pure_YM_beta1_over_2beta0sq_all_Nc": "51/121",
+    "scheme_invariance_b0_diff": 0,
+    "scheme_invariance_b1_diff": 0,
+    "scheme_dependence_b2_shift": "c1*(B1 + B0*c1) - B0*c2",
+    "SU3_Nf_AF_exact": "33/2",
+    "SU3_Nf_BZ_exact": "153/19",
+    "rg_2loop_asymptotic_scaling_order0_1_vanish": true
+  },
+  "check4_gqw_running_and_sin2_thetaW": {
+    "gqw_Ngen_deriv_b3_minus_b2": 0,
+    "gqw_Ngen_deriv_b2_minus_b1": 0,
+    "gqw_B_ratio_SM_exact": "115/218",
+    "gqw_B_ratio_MSSM_exact": "5/7",
+    "gqw_sin2_thetaW_closed_form_diff": 0
+  },
+  "check5_T10_matsubara_and_4mn4fp_in2_80dig": {
+    "matsubara_T10_exact_diff": 0,
+    "matsubara_T10_numeric": 0.3090169943749474,
+    "nested_4MN4FP_in2_rev_err_80dig": "0``79.01992667335536"
+  }
+}

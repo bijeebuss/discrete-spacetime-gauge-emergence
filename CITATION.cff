@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this code, formal proofs, datasets, or report, please cite it as below."
 type: software
 title: "Emergent Standard Model Gauge Structure, Coupling Normalization Bounds, and Testable Phenomenology on Dynamically Rewritten Discrete Spacetimes"
-version: "1.0.0"
-date-released: "2026-12-31"
+version: "1.0.1"
+date-released: "2027-01-01"
 authors:
   - family-names: "Welnick"
     given-names: "Michael C"

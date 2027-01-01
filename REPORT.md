@@ -1,7 +1,7 @@
 # Emergent Standard Model Gauge Structure, Coupling Normalization Bounds, and Testable Phenomenology on Dynamically Rewritten Discrete Spacetimes
 
 **Author:** Michael C Welnick  
-**Version:** 1.0.0 — 2026-12-31  
+**Version:** 1.0.1 — 2027-01-01  
 **Code & Formal Proofs License:** Apache-2.0 · **Report & Data License:** CC-BY-4.0  
 **Verification Backbone:** `2,136` append-only experimental ledger records (`34` sweeps), `29` Wolfram Engine 14.3 symbolic/60–80-digit cross-checks, and `17` Lean 4 / Mathlib `v4.29.1` modules (`2,167` audited declarations / `2,106` explicit theorems & lemmas, `37,651` lines, `0 sorryAx`, `0 native_decide`).
 
@@ -119,7 +119,9 @@ Track 3 (`pheno-001`–`pheno-002`, `341` ledger records, `8/8` calibration gate
 ### 4.2 High-Value Open Experimental Follow-Ups
 Two immediate next tests follow directly from this program (explicitly marked as open future work, not completed claims):
 1. **Order of the Spacetime-Birth Transition (`P07` — *LISA / NANOGrav*):** Measuring finite-size Binder cumulants $B_4(V)$ and susceptibility $\chi_{\text{CV}}(V)$ across the `CV ≈ 0.355` crumpled-to-smooth transition to test whether early-universe discrete spacetime smoothing is first-order (sourcing primordial gravitational waves) or a smooth crossover.
-2. **Dynamical Binding-Energy WEP (`B74` — *MICROSCOPE / torsion balances*):** Testing whether composite bound 3D `SO(8)` soliton dimers coupled via WEP-safe $T_{00}(v)$ gravity attract in exact proportion to bound mass-energy $2 M_1 - |E_{\text{bind}}|$ vs. bare constituent count $2 M_1$.
+2. **Dynamical Binding-Energy WEP (`B74` — *MICROSCOPE / torsion balances*):** Building on the binding-energy gravitational equivalence ($M_g = M_i$) motivation in Hutchinson [21] (Paper V) and our static WEP filter (`PH7`), testing whether composite bound 3D `SO(8)` soliton dimers coupled via WEP-safe $T_{00}(v)$ gravity attract in exact proportion to bound mass-energy $2 M_1 - |E_{\text{bind}}|$ vs. bare constituent count $2 M_1$.
+
+*(Motivation note: Track 3's multi-spin induced-gravity stability test [`PH1`], 16-state $\mathrm{Cl}(6)/SO(10)$ unification & generation-window test [`PH6`], and composite binding-energy WEP test [`PH7`, `B74`] were partially motivated by leads in L. Hutchinson's open-source preprint series `lukehutch/gr-qc` [21]—specifically Papers III and V—and anchored quantitatively to peer-reviewed primary sources [3, 13, 17, 19].)*
 
 ---
 
@@ -185,3 +187,4 @@ Every numerical claim in this report traces directly to code in [`simulations/`]
 18. Z. Cao et al. (LHAASO Collaboration), *Stringent Tests of Lorentz Invariance Violation from LHAASO Observations of GRB 221009A*, Phys. Rev. Lett. **133**, 071501 (2024), `arXiv:2402.06009`.
 19. S. Abe et al. (KamLAND-Zen Collaboration), *Search for Majorana Neutrinos with the Complete KamLAND-Zen Dataset*, Phys. Rev. Lett. **135**, 262501 (2025), `arXiv:2406.11438`.
 20. H. Georgi, H. R. Quinn & S. Weinberg, *Hierarchy of Interactions in Unified Gauge Theories*, Phys. Rev. Lett. **33**, 451 (1974).
+21. L. Hutchinson, *Papers on General Relativity, Quantum Mechanics, Cosmology, and Particle Theory* (including Paper III, `03_dynamical_fields`: *Dynamical Field Equations from Vacuum Bandwidth*, and Paper V, `05_particle_theory`: *Quaternionic–Octonionic Particle Theory*), open-source preprint & Lean 4 repository, `https://github.com/lukehutch/gr-qc` (motivating reference for multi-spin Kabat stability [`PH1`], 16-state $\mathrm{Cl}(6)/SO(10)$ unification & generation-window bounds [`PH6`], and composite binding-energy gravitational equivalence $M_g = M_i$ [`PH7`, `B74`]).

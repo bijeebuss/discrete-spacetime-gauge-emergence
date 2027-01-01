@@ -1,7 +1,7 @@
 # Emergent Standard Model Gauge Structure, Coupling Normalization Bounds, and Testable Phenomenology on Dynamically Rewritten Discrete Spacetimes
 
 **Author:** Michael C Welnick  
-**Version:** 1.0.0 (2026-12-31)  
+**Version:** 1.0.1 (2027-01-01)  
 **License:** Code & Lean 4 proofs under [Apache-2.0](./LICENSE-APACHE); Report, Docs & Data under [CC-BY-4.0](./LICENSE-CC-BY-4.0) (see [LICENSE](./LICENSE))
 
 ---
@@ -132,7 +132,7 @@ This investigation was conducted as a human-directed, AI-assisted computational 
 
 ## Archival Integrity & OpenTimestamps
 
-Release archives include a deterministic ZIP bundle and `SHA256SUMS.txt` suitable for cryptographic timestamping via [OpenTimestamps](https://opentimestamps.org/) (`ots stamp SHA256SUMS.txt` / `ots stamp discrete-spacetime-gauge-emergence-v1.0.0.zip`) and permanent archival DOI minting via [Zenodo](https://zenodo.org/).
+Release archives include deterministic ZIP bundles and `SHA256SUMS.txt` manifests suitable for cryptographic timestamping via [OpenTimestamps](https://opentimestamps.org/) and permanent archival DOI minting via [Zenodo](https://zenodo.org/). The original `v1.0.0` release manifest ([`SHA256SUMS.v1.0.0.txt`](./SHA256SUMS.v1.0.0.txt)) and its Bitcoin-anchored proof ([`SHA256SUMS.v1.0.0.txt.ots`](./SHA256SUMS.v1.0.0.txt.ots), confirmed in Bitcoin mainnet blocks `#982526` and `#982527`) are preserved verbatim alongside the current `SHA256SUMS.txt`.
 
 ## Citation
 
